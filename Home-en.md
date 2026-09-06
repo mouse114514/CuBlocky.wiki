@@ -8,18 +8,18 @@ CuBlocky is a standalone desktop application (.NET 9 Kestrel + React frontend) t
 
 ## Features
 
-- **Visual Block Editor** â€” Blockly v12.5 with custom CU-specific blocks, zelos renderer, infinite scroll workspace
-- **100+ Block Types** â€” Events, body/limb, items, recipes, buildings, tiles, liquids, world manipulation, flow control, math, variables, lists
-- **Advanced Item System** â€” Tools, wearables, containers, batteries, lights, bandages, syringes, liquid containers (CCL `CustomItemInfo`)
-- **Custom Liquids** â€” Register liquids with color, flags (drinkable, injectable, etc.)
-- **Event System** â€” 10 game event hooks (Harmony patches): awake, update, hurt, die, pickup, drop, wear, heal, laststand, enter_world
-- **Item Use Handlers** â€” Custom use/limb-use behavior per item
-- **Asset Management** â€” Upload sprites, project-scoped asset storage, sprite picker field in blocks
-- **One-Click Build** â€” Compile blueprint â†’ C# project â†’ DLL
-- **Project Management** â€” Create, open, save, delete mod projects
-- **Bilingual UI** â€” Chinese/English with real-time switching
-- **100+ Vanilla Items** â€” Dropdown with all game items
-- **Auto-open Browser** â€” Server opens default browser on startup
+- **Visual Block Editor** â€?Blockly v12.5 with custom CU-specific blocks, zelos renderer, infinite scroll workspace
+- **100+ Block Types** â€?Events, body/limb, items, recipes, buildings, tiles, liquids, world manipulation, flow control, math, variables, lists
+- **Advanced Item System** â€?Tools, wearables, containers, batteries, lights, bandages, syringes, liquid containers (CCL `CustomItemInfo`)
+- **Custom Liquids** â€?Register liquids with color, flags (drinkable, injectable, etc.)
+- **Event System** â€?10 game event hooks (Harmony patches): awake, update, hurt, die, pickup, drop, wear, heal, laststand, enter_world
+- **Item Use Handlers** â€?Custom use/limb-use behavior per item
+- **Asset Management** â€?Upload sprites, project-scoped asset storage, sprite picker field in blocks
+- **One-Click Build** â€?Compile blueprint â†?C# project â†?DLL
+- **Project Management** â€?Create, open, save, delete mod projects
+- **Bilingual UI** â€?Chinese/English with real-time switching
+- **100+ Vanilla Items** â€?Dropdown with all game items
+- **Auto-open Browser** â€?Server opens default browser on startup
 
 ## Quick Start
 
@@ -33,7 +33,7 @@ CuBlocky is a standalone desktop application (.NET 9 Kestrel + React frontend) t
 ### Run
 
 **Pre-built (GitHub Releases):**
-1. Download [CuBlocky-v0.1.3.zip](https://github.com/mouse114514/CuBlocky/releases/download/v0.1.3/CuBlocky-v0.1.3.zip)
+1. Download [GitHub Releases](https://github.com/mouse114514/CuBlocky/releases)
 2. Extract to any folder
 3. Run `CuBlocky.Server.exe`
 4. Browser opens automatically to `http://localhost:5099`

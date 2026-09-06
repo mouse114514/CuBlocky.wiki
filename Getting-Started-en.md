@@ -4,10 +4,10 @@
 
 ## Requirements
 
-1. **Casualties Unknown** â€” Installed via Steam
-2. **CUCoreLib (CCL)** â€” [Installation Guide](https://cucorelib.jimmyking.dev)
-3. **.NET 9 Runtime** â€” [Download](https://dotnet.microsoft.com/download/dotnet/9.0)
-4. **CuBlocky** â€” [Download v0.1.3](https://github.com/mouse114514/CuBlocky/releases/download/v0.1.3/CuBlocky-v0.1.3.zip)
+1. **Casualties Unknown** â€?Installed via Steam
+2. **CUCoreLib (CCL)** â€?[Installation Guide](https://cucorelib.jimmyking.dev)
+3. **.NET 9 Runtime** â€?[Download](https://dotnet.microsoft.com/download/dotnet/9.0)
+4. **CuBlocky** â€?[Download v0.1.3](https://github.com/mouse114514/CuBlocky/releases/download/v0.1.3/CuBlocky-v0.1.3.zip)
 
 ## Step 1: Launch CuBlocky
 
@@ -78,5 +78,5 @@ Recipe:
 
 ## Next Steps
 
-- [Block Reference](Blocks-en) â€” All available blocks
-- [API Reference](API-en) â€” Backend API endpoints
+- [Block Reference](Blocks-en) â€?All available blocks
+- [API Reference](API-en) â€?Backend API endpoints
