@@ -1,25 +1,23 @@
 # CuBlocky
 
-> **[ä¸­æ–‡ç‰ˆ](Home-zh)**
+> **[ä¸­æ–‡ç‰ˆ](Home-zh)** | [Back to Home](Home)
 
-Scratch-style block editor for creating [Casualties Unknown](https://store.steampowered.com/app/3113590/Casualties_Unknown/) mods.
-
-CuBlocky is a standalone desktop application (.NET 9 Kestrel + React frontend) that lets you visually design mod logic and content using drag-and-drop blocks, then compiles it into a complete [CUCoreLib (CCL)](https://github.com/jimmyking9999999/CUCoreLib)-dependent mod project (DLL).
+Scratch-style block editor for creating [Casualties Unknown](https://store.steampowered.com/app/3113590/Casualties_Unknown/) mods. Standalone desktop app (.NET 9 Kestrel + React frontend), drag-and-drop blocks â†’ compile â†’ DLL.
 
 ## Features
 
-- **Visual Block Editor** â€?Blockly v12.5 with custom CU-specific blocks, zelos renderer, infinite scroll workspace
-- **100+ Block Types** â€?Events, body/limb, items, recipes, buildings, tiles, liquids, world manipulation, flow control, math, variables, lists
-- **Advanced Item System** â€?Tools, wearables, containers, batteries, lights, bandages, syringes, liquid containers (CCL `CustomItemInfo`)
-- **Custom Liquids** â€?Register liquids with color, flags (drinkable, injectable, etc.)
-- **Event System** â€?10 game event hooks (Harmony patches): awake, update, hurt, die, pickup, drop, wear, heal, laststand, enter_world
-- **Item Use Handlers** â€?Custom use/limb-use behavior per item
-- **Asset Management** â€?Upload sprites, project-scoped asset storage, sprite picker field in blocks
-- **One-Click Build** â€?Compile blueprint â†?C# project â†?DLL
-- **Project Management** â€?Create, open, save, delete mod projects
-- **Bilingual UI** â€?Chinese/English with real-time switching
-- **100+ Vanilla Items** â€?Dropdown with all game items
-- **Auto-open Browser** â€?Server opens default browser on startup
+- **Visual Block Editor** â€” Blockly v12.5, custom CU blocks, zelos renderer, infinite scroll workspace
+- **100+ Block Types** â€” Events, body/limb, items, recipes, buildings, tiles, liquids, world manipulation, flow control, math, variables, lists
+- **Advanced Item System** â€” Tools, wearables, containers, batteries, lights, bandages, syringes, liquid containers (CCL CustomItemInfo)
+- **Custom Liquids** â€” Register liquids with color, flags (drinkable, injectable, etc.)
+- **Event System** â€” 10 game event hooks (Harmony patches): awake, update, hurt, die, pickup, drop, wear, heal, laststand, enter_world
+- **Item Use Handlers** â€” Custom use/limb-use behavior per item
+- **Asset Management** â€” Upload sprites, project-scoped asset storage, sprite picker in blocks
+- **One-Click Build** â€” Blueprint â†’ C# project â†’ DLL
+- **Project Management** â€” Create, open, save, delete mod projects
+- **Bilingual UI** â€” Chinese/English real-time switching
+- **100+ Vanilla Items** â€” Dropdown with all game items
+- **Auto-open Browser** â€” Server opens default browser on startup
 
 ## Quick Start
 
@@ -33,7 +31,7 @@ CuBlocky is a standalone desktop application (.NET 9 Kestrel + React frontend) t
 ### Run
 
 **Pre-built (GitHub Releases):**
-1. Download [GitHub Releases](https://github.com/mouse114514/CuBlocky/releases)
+1. Go to [Releases](https://github.com/mouse114514/CuBlocky/releases) and download the latest version
 2. Extract to any folder
 3. Run `CuBlocky.Server.exe`
 4. Browser opens automatically to `http://localhost:5099`
@@ -42,6 +40,14 @@ CuBlocky is a standalone desktop application (.NET 9 Kestrel + React frontend) t
 1. Clone the repo
 2. Run `.\Launch.ps1` (builds frontend + server automatically)
 3. Browser opens to `http://localhost:5099`
+
+## Documentation
+
+| Page | Description |
+|------|-------------|
+| [Getting Started](Getting-Started-en) | First mod in 7 steps |
+| [Block Reference](Blocks-en) | All 100+ blocks, organized by category |
+| [API Reference](API-en) | Backend REST endpoints, data models |
 
 ## Block Categories
 
@@ -78,7 +84,7 @@ CuBlocky is a standalone desktop application (.NET 9 Kestrel + React frontend) t
 
 ## Links
 
-- **GitHub:** https://github.com/mouse114514/CuBlocky
-- **CCL Docs:** https://cucorelib.jimmyking.dev
-- **CCL Source:** https://github.com/jimmyking9999999/CUCoreLib
-- **License:** MIT
+- [GitHub Repository](https://github.com/mouse114514/CuBlocky)
+- [CCL Documentation](https://cucorelib.jimmyking.dev)
+- [CCL Source](https://github.com/jimmyking9999999/CUCoreLib)
+- [MIT License](https://github.com/mouse114514/CuBlocky/blob/master/LICENSE)
