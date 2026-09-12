@@ -18,8 +18,8 @@
 
 | 积木 | 名称 | 说明 |
 |------|------|------|
-| ![注册地块](../../images/blocks/tiles/cu_register_tile.png) | 注册地块 | 注册一个新的自定义地块。 |
-| ![设置地块属性](../../images/blocks/tiles/cu_tile_set_property.png) | 设置地块属性 | 设置地块的属性。 |
+| ![注册地块](images/blocks/tiles/cu_register_tile.png) | 注册地块 | 注册一个新的自定义地块。 |
+| ![设置地块属性](images/blocks/tiles/cu_tile_set_property.png) | 设置地块属性 | 设置地块的属性。 |
 
 ---
 
@@ -27,7 +27,7 @@
 
 ### 注册地块
 
-![注册地块](../../images/blocks/tiles/cu_register_tile.png)
+![注册地块](images/blocks/tiles/cu_register_tile.png)
 
 注册一个新的自定义地块。
 
@@ -37,7 +37,7 @@
 
 ### 设置地块属性
 
-![设置地块属性](../../images/blocks/tiles/cu_tile_set_property.png)
+![设置地块属性](images/blocks/tiles/cu_tile_set_property.png)
 
 设置地块的属性。
 

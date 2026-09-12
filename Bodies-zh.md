@@ -18,19 +18,19 @@
 
 | 积木 | 名称 | 说明 |
 |------|------|------|
-| ![吃](../../images/blocks/bodies/cu_eat.png) | 吃 | 消耗食物，增加饥饿值和体重。 |
-| ![喝水](../../images/blocks/bodies/cu_drink.png) | 喝水 | 喝水，补充水分。 |
-| ![设置快乐度](../../images/blocks/bodies/cu_set_happiness.png) | 设置快乐度 | 设置玩家的快乐度。 |
-| ![设置体温](../../images/blocks/bodies/cu_set_temperature.png) | 设置体温 | 设置玩家的体温。 |
-| ![说话](../../images/blocks/bodies/cu_talk.png) | 说话 | 让玩家说出指定文字。 |
-| ![执行命令](../../images/blocks/bodies/cu_run_command.png) | 执行命令 | 执行游戏命令。 |
-| ![设置疼痛](../../images/blocks/bodies/cu_set_pain.png) | 设置疼痛 | 设置玩家的疼痛程度。 |
-| ![设置压力](../../images/blocks/bodies/cu_set_stress.png) | 设置压力 | 设置玩家的压力水平。 |
-| ![设置心率](../../images/blocks/bodies/cu_set_heart_rate.png) | 设置心率 | 设置玩家的心率。 |
-| ![设置血压](../../images/blocks/bodies/cu_set_blood_pressure.png) | 设置血压 | 设置玩家的血压。 |
-| ![设置免疫力](../../images/blocks/bodies/cu_set_immunity.png) | 设置免疫力 | 设置玩家的免疫力。 |
-| ![睡觉](../../images/blocks/bodies/cu_sleep.png) | 睡觉 | 让玩家进入睡眠状态。 |
-| ![醒来](../../images/blocks/bodies/cu_wake.png) | 醒来 | 让玩家从睡眠中醒来。 |
+| ![吃](images/blocks/bodies/cu_eat.png) | 吃 | 消耗食物，增加饥饿值和体重。 |
+| ![喝水](images/blocks/bodies/cu_drink.png) | 喝水 | 喝水，补充水分。 |
+| ![设置快乐度](images/blocks/bodies/cu_set_happiness.png) | 设置快乐度 | 设置玩家的快乐度。 |
+| ![设置体温](images/blocks/bodies/cu_set_temperature.png) | 设置体温 | 设置玩家的体温。 |
+| ![说话](images/blocks/bodies/cu_talk.png) | 说话 | 让玩家说出指定文字。 |
+| ![执行命令](images/blocks/bodies/cu_run_command.png) | 执行命令 | 执行游戏命令。 |
+| ![设置疼痛](images/blocks/bodies/cu_set_pain.png) | 设置疼痛 | 设置玩家的疼痛程度。 |
+| ![设置压力](images/blocks/bodies/cu_set_stress.png) | 设置压力 | 设置玩家的压力水平。 |
+| ![设置心率](images/blocks/bodies/cu_set_heart_rate.png) | 设置心率 | 设置玩家的心率。 |
+| ![设置血压](images/blocks/bodies/cu_set_blood_pressure.png) | 设置血压 | 设置玩家的血压。 |
+| ![设置免疫力](images/blocks/bodies/cu_set_immunity.png) | 设置免疫力 | 设置玩家的免疫力。 |
+| ![睡觉](images/blocks/bodies/cu_sleep.png) | 睡觉 | 让玩家进入睡眠状态。 |
+| ![醒来](images/blocks/bodies/cu_wake.png) | 醒来 | 让玩家从睡眠中醒来。 |
 
 ---
 
@@ -38,7 +38,7 @@
 
 ### 吃
 
-![吃](../../images/blocks/bodies/cu_eat.png)
+![吃](images/blocks/bodies/cu_eat.png)
 
 消耗食物，增加饥饿值和体重。
 
@@ -48,7 +48,7 @@
 
 ### 喝水
 
-![喝水](../../images/blocks/bodies/cu_drink.png)
+![喝水](images/blocks/bodies/cu_drink.png)
 
 喝水，补充水分。
 
@@ -58,7 +58,7 @@
 
 ### 设置快乐度
 
-![设置快乐度](../../images/blocks/bodies/cu_set_happiness.png)
+![设置快乐度](images/blocks/bodies/cu_set_happiness.png)
 
 设置玩家的快乐度。
 
@@ -68,7 +68,7 @@
 
 ### 设置体温
 
-![设置体温](../../images/blocks/bodies/cu_set_temperature.png)
+![设置体温](images/blocks/bodies/cu_set_temperature.png)
 
 设置玩家的体温。
 
@@ -78,7 +78,7 @@
 
 ### 说话
 
-![说话](../../images/blocks/bodies/cu_talk.png)
+![说话](images/blocks/bodies/cu_talk.png)
 
 让玩家说出指定文字。
 
@@ -88,7 +88,7 @@
 
 ### 执行命令
 
-![执行命令](../../images/blocks/bodies/cu_run_command.png)
+![执行命令](images/blocks/bodies/cu_run_command.png)
 
 执行游戏命令。
 
@@ -98,7 +98,7 @@
 
 ### 设置疼痛
 
-![设置疼痛](../../images/blocks/bodies/cu_set_pain.png)
+![设置疼痛](images/blocks/bodies/cu_set_pain.png)
 
 设置玩家的疼痛程度。
 
@@ -108,7 +108,7 @@
 
 ### 设置压力
 
-![设置压力](../../images/blocks/bodies/cu_set_stress.png)
+![设置压力](images/blocks/bodies/cu_set_stress.png)
 
 设置玩家的压力水平。
 
@@ -118,7 +118,7 @@
 
 ### 设置心率
 
-![设置心率](../../images/blocks/bodies/cu_set_heart_rate.png)
+![设置心率](images/blocks/bodies/cu_set_heart_rate.png)
 
 设置玩家的心率。
 
@@ -128,7 +128,7 @@
 
 ### 设置血压
 
-![设置血压](../../images/blocks/bodies/cu_set_blood_pressure.png)
+![设置血压](images/blocks/bodies/cu_set_blood_pressure.png)
 
 设置玩家的血压。
 
@@ -138,7 +138,7 @@
 
 ### 设置免疫力
 
-![设置免疫力](../../images/blocks/bodies/cu_set_immunity.png)
+![设置免疫力](images/blocks/bodies/cu_set_immunity.png)
 
 设置玩家的免疫力。
 
@@ -148,7 +148,7 @@
 
 ### 睡觉
 
-![睡觉](../../images/blocks/bodies/cu_sleep.png)
+![睡觉](images/blocks/bodies/cu_sleep.png)
 
 让玩家进入睡眠状态。
 
@@ -158,7 +158,7 @@
 
 ### 醒来
 
-![醒来](../../images/blocks/bodies/cu_wake.png)
+![醒来](images/blocks/bodies/cu_wake.png)
 
 让玩家从睡眠中醒来。
 

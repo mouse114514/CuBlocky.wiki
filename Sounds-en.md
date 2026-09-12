@@ -18,8 +18,8 @@ Sound blocks are used to play various sound effects in the game.
 
 | Block | Name | Description |
 |------|------|------|
-| ![Play Sound](../../images/blocks/sounds/cu_play_sound.png) | Play Sound | Play a sound effect at the current position. |
-| ![Play Sound At](../../images/blocks/sounds/cu_play_sound_at.png) | Play Sound At | Play a sound effect at specified coordinates with volume control. |
+| ![Play Sound](images/blocks/sounds/cu_play_sound.png) | Play Sound | Play a sound effect at the current position. |
+| ![Play Sound At](images/blocks/sounds/cu_play_sound_at.png) | Play Sound At | Play a sound effect at specified coordinates with volume control. |
 
 ---
 
@@ -27,7 +27,7 @@ Sound blocks are used to play various sound effects in the game.
 
 ### Play Sound
 
-![Play Sound](../../images/blocks/sounds/cu_play_sound.png)
+![Play Sound](images/blocks/sounds/cu_play_sound.png)
 
 Play a sound effect at the current position.
 
@@ -37,7 +37,7 @@ Play a sound effect at the current position.
 
 ### Play Sound At
 
-![Play Sound At](../../images/blocks/sounds/cu_play_sound_at.png)
+![Play Sound At](images/blocks/sounds/cu_play_sound_at.png)
 
 Play a sound effect at specified coordinates with volume control.
 

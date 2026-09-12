@@ -18,8 +18,8 @@
 
 | 积木 | 名称 | 说明 |
 |------|------|------|
-| ![播放音效](../../images/blocks/sounds/cu_play_sound.png) | 播放音效 | 在当前位置播放音效。 |
-| ![在指定位置播放音效](../../images/blocks/sounds/cu_play_sound_at.png) | 在指定位置播放音效 | 在指定坐标播放音效，可设置音量。 |
+| ![播放音效](images/blocks/sounds/cu_play_sound.png) | 播放音效 | 在当前位置播放音效。 |
+| ![在指定位置播放音效](images/blocks/sounds/cu_play_sound_at.png) | 在指定位置播放音效 | 在指定坐标播放音效，可设置音量。 |
 
 ---
 
@@ -27,7 +27,7 @@
 
 ### 播放音效
 
-![播放音效](../../images/blocks/sounds/cu_play_sound.png)
+![播放音效](images/blocks/sounds/cu_play_sound.png)
 
 在当前位置播放音效。
 
@@ -37,7 +37,7 @@
 
 ### 在指定位置播放音效
 
-![在指定位置播放音效](../../images/blocks/sounds/cu_play_sound_at.png)
+![在指定位置播放音效](images/blocks/sounds/cu_play_sound_at.png)
 
 在指定坐标播放音效，可设置音量。
 

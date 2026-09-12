@@ -18,11 +18,11 @@ Flow control blocks manage program execution flow like conditionals and loops.
 
 | Block | Name | Description |
 |------|------|------|
-| ![If...Then](../../images/blocks/flows/cu_if.png) | If...Then | Conditional check, executes internal code when condition is met. |
-| ![If...Then...Else](../../images/blocks/flows/cu_if_else.png) | If...Then...Else | Conditional check with else branch. |
-| ![Repeat...Times](../../images/blocks/flows/cu_repeat.png) | Repeat...Times | Execute code a specified number of times. |
-| ![While Loop](../../images/blocks/flows/cu_while.png) | While Loop | Continuously loop while condition is met. |
-| ![For Loop](../../images/blocks/flows/cu_for_loop.png) | For Loop | Loop from start value to end value. |
+| ![If...Then](images/blocks/flows/cu_if.png) | If...Then | Conditional check, executes internal code when condition is met. |
+| ![If...Then...Else](images/blocks/flows/cu_if_else.png) | If...Then...Else | Conditional check with else branch. |
+| ![Repeat...Times](images/blocks/flows/cu_repeat.png) | Repeat...Times | Execute code a specified number of times. |
+| ![While Loop](images/blocks/flows/cu_while.png) | While Loop | Continuously loop while condition is met. |
+| ![For Loop](images/blocks/flows/cu_for_loop.png) | For Loop | Loop from start value to end value. |
 
 ---
 
@@ -30,7 +30,7 @@ Flow control blocks manage program execution flow like conditionals and loops.
 
 ### If...Then
 
-![If...Then](../../images/blocks/flows/cu_if.png)
+![If...Then](images/blocks/flows/cu_if.png)
 
 Conditional check, executes internal code when condition is met.
 
@@ -40,7 +40,7 @@ Conditional check, executes internal code when condition is met.
 
 ### If...Then...Else
 
-![If...Then...Else](../../images/blocks/flows/cu_if_else.png)
+![If...Then...Else](images/blocks/flows/cu_if_else.png)
 
 Conditional check with else branch.
 
@@ -50,7 +50,7 @@ Conditional check with else branch.
 
 ### Repeat...Times
 
-![Repeat...Times](../../images/blocks/flows/cu_repeat.png)
+![Repeat...Times](images/blocks/flows/cu_repeat.png)
 
 Execute code a specified number of times.
 
@@ -60,7 +60,7 @@ Execute code a specified number of times.
 
 ### While Loop
 
-![While Loop](../../images/blocks/flows/cu_while.png)
+![While Loop](images/blocks/flows/cu_while.png)
 
 Continuously loop while condition is met.
 
@@ -70,7 +70,7 @@ Continuously loop while condition is met.
 
 ### For Loop
 
-![For Loop](../../images/blocks/flows/cu_for_loop.png)
+![For Loop](images/blocks/flows/cu_for_loop.png)
 
 Loop from start value to end value.
 

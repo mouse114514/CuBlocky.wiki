@@ -18,10 +18,10 @@ World action blocks modify the game world, like placing/breaking blocks, spawnin
 
 | Block | Name | Description |
 |------|------|------|
-| ![Set Block](../../images/blocks/worlds/cu_world_set_block.png) | Set Block | Place a block at specified coordinates. |
-| ![Destroy Block](../../images/blocks/worlds/cu_world_destroy_block.png) | Destroy Block | Destroy a block at specified coordinates. |
-| ![Spawn Item](../../images/blocks/worlds/cu_world_spawn_item.png) | Spawn Item | Spawn an item at specified coordinates. |
-| ![Give Item to Player](../../images/blocks/worlds/cu_world_give_item.png) | Give Item to Player | Give a specified quantity of an item to the player. |
+| ![Set Block](images/blocks/worlds/cu_world_set_block.png) | Set Block | Place a block at specified coordinates. |
+| ![Destroy Block](images/blocks/worlds/cu_world_destroy_block.png) | Destroy Block | Destroy a block at specified coordinates. |
+| ![Spawn Item](images/blocks/worlds/cu_world_spawn_item.png) | Spawn Item | Spawn an item at specified coordinates. |
+| ![Give Item to Player](images/blocks/worlds/cu_world_give_item.png) | Give Item to Player | Give a specified quantity of an item to the player. |
 
 ---
 
@@ -29,7 +29,7 @@ World action blocks modify the game world, like placing/breaking blocks, spawnin
 
 ### Set Block
 
-![Set Block](../../images/blocks/worlds/cu_world_set_block.png)
+![Set Block](images/blocks/worlds/cu_world_set_block.png)
 
 Place a block at specified coordinates.
 
@@ -39,7 +39,7 @@ Place a block at specified coordinates.
 
 ### Destroy Block
 
-![Destroy Block](../../images/blocks/worlds/cu_world_destroy_block.png)
+![Destroy Block](images/blocks/worlds/cu_world_destroy_block.png)
 
 Destroy a block at specified coordinates.
 
@@ -49,7 +49,7 @@ Destroy a block at specified coordinates.
 
 ### Spawn Item
 
-![Spawn Item](../../images/blocks/worlds/cu_world_spawn_item.png)
+![Spawn Item](images/blocks/worlds/cu_world_spawn_item.png)
 
 Spawn an item at specified coordinates.
 
@@ -59,7 +59,7 @@ Spawn an item at specified coordinates.
 
 ### Give Item to Player
 
-![Give Item to Player](../../images/blocks/worlds/cu_world_give_item.png)
+![Give Item to Player](images/blocks/worlds/cu_world_give_item.png)
 
 Give a specified quantity of an item to the player.
 

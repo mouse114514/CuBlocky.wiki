@@ -18,9 +18,9 @@
 
 | 积木 | 名称 | 说明 |
 |------|------|------|
-| ![获取列表项](../../images/blocks/lists/cu_list_get.png) | 获取列表项 | 获取列表中指定索引的项。 |
-| ![列表长度](../../images/blocks/lists/cu_list_length.png) | 列表长度 | 获取列表的长度。 |
-| ![添加到列表](../../images/blocks/lists/cu_list_add.png) | 添加到列表 | 向列表中添加一个项。 |
+| ![获取列表项](images/blocks/lists/cu_list_get.png) | 获取列表项 | 获取列表中指定索引的项。 |
+| ![列表长度](images/blocks/lists/cu_list_length.png) | 列表长度 | 获取列表的长度。 |
+| ![添加到列表](images/blocks/lists/cu_list_add.png) | 添加到列表 | 向列表中添加一个项。 |
 
 ---
 
@@ -28,7 +28,7 @@
 
 ### 获取列表项
 
-![获取列表项](../../images/blocks/lists/cu_list_get.png)
+![获取列表项](images/blocks/lists/cu_list_get.png)
 
 获取列表中指定索引的项。
 
@@ -38,7 +38,7 @@
 
 ### 列表长度
 
-![列表长度](../../images/blocks/lists/cu_list_length.png)
+![列表长度](images/blocks/lists/cu_list_length.png)
 
 获取列表的长度。
 
@@ -48,7 +48,7 @@
 
 ### 添加到列表
 
-![添加到列表](../../images/blocks/lists/cu_list_add.png)
+![添加到列表](images/blocks/lists/cu_list_add.png)
 
 向列表中添加一个项。
 

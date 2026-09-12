@@ -18,18 +18,18 @@
 
 | 积木 | 名称 | 说明 |
 |------|------|------|
-| ![当 mod 启动](../../images/blocks/events/cu_when_awake.png) | 当 mod 启动 | 游戏加载时触发，通常用于初始化变量和设置。 |
-| ![每帧更新](../../images/blocks/events/cu_when_update.png) | 每帧更新 | 每帧调用一次，用于持续更新逻辑。 |
-| ![当受到伤害](../../images/blocks/events/cu_when_hurt.png) | 当受到伤害 | 玩家受到伤害时触发。 |
-| ![当死亡](../../images/blocks/events/cu_when_die.png) | 当死亡 | 玩家死亡时触发。 |
-| ![当拾起物品](../../images/blocks/events/cu_when_pickup.png) | 当拾起物品 | 玩家拾起物品时触发。 |
-| ![当丢弃物品](../../images/blocks/events/cu_when_drop.png) | 当丢弃物品 | 玩家丢弃物品时触发。 |
-| ![当穿戴装备](../../images/blocks/events/cu_when_wear.png) | 当穿戴装备 | 玩家穿戴装备时触发。 |
-| ![当被治疗](../../images/blocks/events/cu_when_heal.png) | 当被治疗 | 玩家被治疗时触发。 |
-| ![当濒死战起](../../images/blocks/events/cu_when_laststand.png) | 当濒死战起 | 玩家濒死站起时触发。 |
-| ![当进入世界](../../images/blocks/events/cu_when_enter_world.png) | 当进入世界 | 玩家进入新世界时触发。 |
-| ![物品使用时](../../images/blocks/events/cu_define_item_use.png) | 物品使用时 | 定义自定义物品被使用时的行为。 |
-| ![物品肢体使用时](../../images/blocks/events/cu_define_item_limb_use.png) | 物品肢体使用时 | 定义自定义物品被肢体使用时的行为。 |
+| ![当 mod 启动](images/blocks/events/cu_when_awake.png) | 当 mod 启动 | 游戏加载时触发，通常用于初始化变量和设置。 |
+| ![每帧更新](images/blocks/events/cu_when_update.png) | 每帧更新 | 每帧调用一次，用于持续更新逻辑。 |
+| ![当受到伤害](images/blocks/events/cu_when_hurt.png) | 当受到伤害 | 玩家受到伤害时触发。 |
+| ![当死亡](images/blocks/events/cu_when_die.png) | 当死亡 | 玩家死亡时触发。 |
+| ![当拾起物品](images/blocks/events/cu_when_pickup.png) | 当拾起物品 | 玩家拾起物品时触发。 |
+| ![当丢弃物品](images/blocks/events/cu_when_drop.png) | 当丢弃物品 | 玩家丢弃物品时触发。 |
+| ![当穿戴装备](images/blocks/events/cu_when_wear.png) | 当穿戴装备 | 玩家穿戴装备时触发。 |
+| ![当被治疗](images/blocks/events/cu_when_heal.png) | 当被治疗 | 玩家被治疗时触发。 |
+| ![当濒死战起](images/blocks/events/cu_when_laststand.png) | 当濒死战起 | 玩家濒死站起时触发。 |
+| ![当进入世界](images/blocks/events/cu_when_enter_world.png) | 当进入世界 | 玩家进入新世界时触发。 |
+| ![物品使用时](images/blocks/events/cu_define_item_use.png) | 物品使用时 | 定义自定义物品被使用时的行为。 |
+| ![物品肢体使用时](images/blocks/events/cu_define_item_limb_use.png) | 物品肢体使用时 | 定义自定义物品被肢体使用时的行为。 |
 
 ---
 
@@ -37,7 +37,7 @@
 
 ### 当 mod 启动
 
-![当 mod 启动](../../images/blocks/events/cu_when_awake.png)
+![当 mod 启动](images/blocks/events/cu_when_awake.png)
 
 游戏加载时触发，通常用于初始化变量和设置。
 
@@ -47,7 +47,7 @@
 
 ### 每帧更新
 
-![每帧更新](../../images/blocks/events/cu_when_update.png)
+![每帧更新](images/blocks/events/cu_when_update.png)
 
 每帧调用一次，用于持续更新逻辑。
 
@@ -57,7 +57,7 @@
 
 ### 当受到伤害
 
-![当受到伤害](../../images/blocks/events/cu_when_hurt.png)
+![当受到伤害](images/blocks/events/cu_when_hurt.png)
 
 玩家受到伤害时触发。
 
@@ -67,7 +67,7 @@
 
 ### 当死亡
 
-![当死亡](../../images/blocks/events/cu_when_die.png)
+![当死亡](images/blocks/events/cu_when_die.png)
 
 玩家死亡时触发。
 
@@ -77,7 +77,7 @@
 
 ### 当拾起物品
 
-![当拾起物品](../../images/blocks/events/cu_when_pickup.png)
+![当拾起物品](images/blocks/events/cu_when_pickup.png)
 
 玩家拾起物品时触发。
 
@@ -87,7 +87,7 @@
 
 ### 当丢弃物品
 
-![当丢弃物品](../../images/blocks/events/cu_when_drop.png)
+![当丢弃物品](images/blocks/events/cu_when_drop.png)
 
 玩家丢弃物品时触发。
 
@@ -97,7 +97,7 @@
 
 ### 当穿戴装备
 
-![当穿戴装备](../../images/blocks/events/cu_when_wear.png)
+![当穿戴装备](images/blocks/events/cu_when_wear.png)
 
 玩家穿戴装备时触发。
 
@@ -107,7 +107,7 @@
 
 ### 当被治疗
 
-![当被治疗](../../images/blocks/events/cu_when_heal.png)
+![当被治疗](images/blocks/events/cu_when_heal.png)
 
 玩家被治疗时触发。
 
@@ -117,7 +117,7 @@
 
 ### 当濒死战起
 
-![当濒死战起](../../images/blocks/events/cu_when_laststand.png)
+![当濒死战起](images/blocks/events/cu_when_laststand.png)
 
 玩家濒死站起时触发。
 
@@ -127,7 +127,7 @@
 
 ### 当进入世界
 
-![当进入世界](../../images/blocks/events/cu_when_enter_world.png)
+![当进入世界](images/blocks/events/cu_when_enter_world.png)
 
 玩家进入新世界时触发。
 
@@ -137,7 +137,7 @@
 
 ### 物品使用时
 
-![物品使用时](../../images/blocks/events/cu_define_item_use.png)
+![物品使用时](images/blocks/events/cu_define_item_use.png)
 
 定义自定义物品被使用时的行为。
 
@@ -147,7 +147,7 @@
 
 ### 物品肢体使用时
 
-![物品肢体使用时](../../images/blocks/events/cu_define_item_limb_use.png)
+![物品肢体使用时](images/blocks/events/cu_define_item_limb_use.png)
 
 定义自定义物品被肢体使用时的行为。
 

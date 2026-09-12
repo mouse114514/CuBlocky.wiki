@@ -18,11 +18,11 @@
 
 | 积木 | 名称 | 说明 |
 |------|------|------|
-| ![注册物品](../../images/blocks/registers/cu_register_item.png) | 注册物品 | 注册一个新的自定义物品，设置 id、名称、描述和精灵图。 |
-| ![精灵图引用](../../images/blocks/registers/cu_sprite_ref.png) | 精灵图引用 | 引用一个精灵图资源。 |
-| ![注册状态效果](../../images/blocks/registers/cu_register_status.png) | 注册状态效果 | 注册一个新的状态效果（buff/debuff）。 |
-| ![注册配方](../../images/blocks/registers/cu_register_recipe.png) | 注册配方 | 注册一个合成配方。 |
-| ![设置物品属性](../../images/blocks/registers/cu_item_set_property.png) | 设置物品属性 | 设置自定义物品的属性。 |
+| ![注册物品](images/blocks/registers/cu_register_item.png) | 注册物品 | 注册一个新的自定义物品，设置 id、名称、描述和精灵图。 |
+| ![精灵图引用](images/blocks/registers/cu_sprite_ref.png) | 精灵图引用 | 引用一个精灵图资源。 |
+| ![注册状态效果](images/blocks/registers/cu_register_status.png) | 注册状态效果 | 注册一个新的状态效果（buff/debuff）。 |
+| ![注册配方](images/blocks/registers/cu_register_recipe.png) | 注册配方 | 注册一个合成配方。 |
+| ![设置物品属性](images/blocks/registers/cu_item_set_property.png) | 设置物品属性 | 设置自定义物品的属性。 |
 
 ---
 
@@ -30,7 +30,7 @@
 
 ### 注册物品
 
-![注册物品](../../images/blocks/registers/cu_register_item.png)
+![注册物品](images/blocks/registers/cu_register_item.png)
 
 注册一个新的自定义物品，设置 id、名称、描述和精灵图。
 
@@ -40,7 +40,7 @@
 
 ### 精灵图引用
 
-![精灵图引用](../../images/blocks/registers/cu_sprite_ref.png)
+![精灵图引用](images/blocks/registers/cu_sprite_ref.png)
 
 引用一个精灵图资源。
 
@@ -50,7 +50,7 @@
 
 ### 注册状态效果
 
-![注册状态效果](../../images/blocks/registers/cu_register_status.png)
+![注册状态效果](images/blocks/registers/cu_register_status.png)
 
 注册一个新的状态效果（buff/debuff）。
 
@@ -60,7 +60,7 @@
 
 ### 注册配方
 
-![注册配方](../../images/blocks/registers/cu_register_recipe.png)
+![注册配方](images/blocks/registers/cu_register_recipe.png)
 
 注册一个合成配方。
 
@@ -70,7 +70,7 @@
 
 ### 设置物品属性
 
-![设置物品属性](../../images/blocks/registers/cu_item_set_property.png)
+![设置物品属性](images/blocks/registers/cu_item_set_property.png)
 
 设置自定义物品的属性。
 

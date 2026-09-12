@@ -18,7 +18,7 @@
 
 | 积木 | 名称 | 说明 |
 |------|------|------|
-| ![注册本地化](../../images/blocks/locales/cu_register_locale.png) | 注册本地化 | 为物品、建筑等注册多语言名称。 |
+| ![注册本地化](images/blocks/locales/cu_register_locale.png) | 注册本地化 | 为物品、建筑等注册多语言名称。 |
 
 ---
 
@@ -26,7 +26,7 @@
 
 ### 注册本地化
 
-![注册本地化](../../images/blocks/locales/cu_register_locale.png)
+![注册本地化](images/blocks/locales/cu_register_locale.png)
 
 为物品、建筑等注册多语言名称。
 
