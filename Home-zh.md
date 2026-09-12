@@ -30,7 +30,7 @@ Scratch 风格的积木编辑器，用于创建 [Casualties Unknown](https://sto
 | [![世界](images/categories/world.png)](Worlds-zh) | 设置/破坏地块、生成物品 |
 | [![建筑](images/categories/building.png)](Buildings-zh) | 注册可放置建筑 |
 | [![方块](images/categories/tile.png)](Tiles-zh) | 注册自定义地块 |
-| [流程](Flows-zh) | 如果/否则、循环 |
+| [![流程](images/categories/flow.png)](Flows-zh) | 如果/否则、循环 |
 | [![取值](images/categories/value.png)](Values-zh) | 数字、字符串、数学运算 |
 | [![布尔](images/categories/boolean.png)](Booleans-zh) | 真/假、比较、逻辑运算 |
 | [![变量](images/categories/var.png)](Variables-zh) | 设置/读取变量 |
@@ -39,12 +39,12 @@ Scratch 风格的积木编辑器，用于创建 [Casualties Unknown](https://sto
 
 ### 教程
 
-| | 页面 | 说明 |
-|---|------|------|
-| 📝 | [第一个模组](Tutorial-FirstMod-zh) | 从零开始创建模组 |
-| 🎮 | [高级物品](Tutorial-AdvancedItems-zh) | 工具、护甲、容器等 |
-| ⚡ | [事件处理](Tutorial-EventHandlers-zh) | 响应游戏事件 |
-| 🔨 | [合成配方](Tutorial-CraftingRecipes-zh) | 定义物品合成 |
+| 页面 | 说明 |
+|------|------|
+| [第一个模组](Tutorial-FirstMod-zh) | 从零开始创建模组 |
+| [高级物品](Tutorial-AdvancedItems-zh) | 工具、护甲、容器等 |
+| [事件处理](Tutorial-EventHandlers-zh) | 响应游戏事件 |
+| [合成配方](Tutorial-CraftingRecipes-zh) | 定义物品合成 |
 
 ---
 
