@@ -18,8 +18,8 @@
 
 | 积木 | 名称 | 说明 |
 |------|------|------|
-| ![设置变量](../../images/blocks/variables/cu_var_set.svg) | 设置变量 | 将变量设置为指定值。 |
-| ![改变变量](../../images/blocks/variables/cu_var_change.svg) | 改变变量 | 将变量增加指定值。 |
+| ![设置变量](../../images/blocks/variables/cu_var_set.png) | 设置变量 | 将变量设置为指定值。 |
+| ![改变变量](../../images/blocks/variables/cu_var_change.png) | 改变变量 | 将变量增加指定值。 |
 
 ---
 
@@ -27,7 +27,7 @@
 
 ### 设置变量
 
-![设置变量](../../images/blocks/variables/cu_var_set.svg)
+![设置变量](../../images/blocks/variables/cu_var_set.png)
 
 将变量设置为指定值。
 
@@ -37,7 +37,7 @@
 
 ### 改变变量
 
-![改变变量](../../images/blocks/variables/cu_var_change.svg)
+![改变变量](../../images/blocks/variables/cu_var_change.png)
 
 将变量增加指定值。
 

@@ -18,13 +18,13 @@
 
 | 积木 | 名称 | 说明 |
 |------|------|------|
-| ![使用/丢弃/装备物品](../../images/blocks/items/cu_item_use.svg) | 使用/丢弃/装备物品 | 使用、丢弃或装备指定物品。 |
-| ![消耗物品](../../images/blocks/items/cu_item_consume.svg) | 消耗物品 | 消耗指定数量的物品。 |
-| ![设置物品耐久](../../images/blocks/items/cu_item_set_condition.svg) | 设置物品耐久 | 设置物品的耐久度。 |
-| ![设置物品重量](../../images/blocks/items/cu_item_set_weight.svg) | 设置物品重量 | 设置物品的重量。 |
-| ![设置物品价值](../../images/blocks/items/cu_item_set_value.svg) | 设置物品价值 | 设置物品的价值。 |
-| ![设置腐烂时间](../../images/blocks/items/cu_item_set_decay.svg) | 设置腐烂时间 | 设置物品的腐烂时间。 |
-| ![设置插槽旋转](../../images/blocks/items/cu_item_set_slot_rotation.svg) | 设置插槽旋转 | 设置物品插槽的旋转角度。 |
+| ![使用/丢弃/装备物品](../../images/blocks/items/cu_item_use.png) | 使用/丢弃/装备物品 | 使用、丢弃或装备指定物品。 |
+| ![消耗物品](../../images/blocks/items/cu_item_consume.png) | 消耗物品 | 消耗指定数量的物品。 |
+| ![设置物品耐久](../../images/blocks/items/cu_item_set_condition.png) | 设置物品耐久 | 设置物品的耐久度。 |
+| ![设置物品重量](../../images/blocks/items/cu_item_set_weight.png) | 设置物品重量 | 设置物品的重量。 |
+| ![设置物品价值](../../images/blocks/items/cu_item_set_value.png) | 设置物品价值 | 设置物品的价值。 |
+| ![设置腐烂时间](../../images/blocks/items/cu_item_set_decay.png) | 设置腐烂时间 | 设置物品的腐烂时间。 |
+| ![设置插槽旋转](../../images/blocks/items/cu_item_set_slot_rotation.png) | 设置插槽旋转 | 设置物品插槽的旋转角度。 |
 
 ---
 
@@ -32,7 +32,7 @@
 
 ### 使用/丢弃/装备物品
 
-![使用/丢弃/装备物品](../../images/blocks/items/cu_item_use.svg)
+![使用/丢弃/装备物品](../../images/blocks/items/cu_item_use.png)
 
 使用、丢弃或装备指定物品。
 
@@ -42,7 +42,7 @@
 
 ### 消耗物品
 
-![消耗物品](../../images/blocks/items/cu_item_consume.svg)
+![消耗物品](../../images/blocks/items/cu_item_consume.png)
 
 消耗指定数量的物品。
 
@@ -52,7 +52,7 @@
 
 ### 设置物品耐久
 
-![设置物品耐久](../../images/blocks/items/cu_item_set_condition.svg)
+![设置物品耐久](../../images/blocks/items/cu_item_set_condition.png)
 
 设置物品的耐久度。
 
@@ -62,7 +62,7 @@
 
 ### 设置物品重量
 
-![设置物品重量](../../images/blocks/items/cu_item_set_weight.svg)
+![设置物品重量](../../images/blocks/items/cu_item_set_weight.png)
 
 设置物品的重量。
 
@@ -72,7 +72,7 @@
 
 ### 设置物品价值
 
-![设置物品价值](../../images/blocks/items/cu_item_set_value.svg)
+![设置物品价值](../../images/blocks/items/cu_item_set_value.png)
 
 设置物品的价值。
 
@@ -82,7 +82,7 @@
 
 ### 设置腐烂时间
 
-![设置腐烂时间](../../images/blocks/items/cu_item_set_decay.svg)
+![设置腐烂时间](../../images/blocks/items/cu_item_set_decay.png)
 
 设置物品的腐烂时间。
 
@@ -92,7 +92,7 @@
 
 ### 设置插槽旋转
 
-![设置插槽旋转](../../images/blocks/items/cu_item_set_slot_rotation.svg)
+![设置插槽旋转](../../images/blocks/items/cu_item_set_slot_rotation.png)
 
 设置物品插槽的旋转角度。
 

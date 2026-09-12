@@ -18,19 +18,19 @@ Body blocks control player body states like hunger, thirst, mood, temperature, e
 
 | Block | Name | Description |
 |------|------|------|
-| ![Eat](../../images/blocks/bodies/cu_eat.svg) | Eat | Consume food, increase hunger and weight. |
-| ![Drink](../../images/blocks/bodies/cu_drink.svg) | Drink | Drink water to replenish hydration. |
-| ![Set Happiness](../../images/blocks/bodies/cu_set_happiness.svg) | Set Happiness | Set the player's happiness level. |
-| ![Set Temperature](../../images/blocks/bodies/cu_set_temperature.svg) | Set Temperature | Set the player's body temperature. |
-| ![Talk](../../images/blocks/bodies/cu_talk.svg) | Talk | Make the player say specified text. |
-| ![Run Command](../../images/blocks/bodies/cu_run_command.svg) | Run Command | Execute a game command. |
-| ![Set Pain](../../images/blocks/bodies/cu_set_pain.svg) | Set Pain | Set the player's pain level. |
-| ![Set Stress](../../images/blocks/bodies/cu_set_stress.svg) | Set Stress | Set the player's stress level. |
-| ![Set Heart Rate](../../images/blocks/bodies/cu_set_heart_rate.svg) | Set Heart Rate | Set the player's heart rate. |
-| ![Set Blood Pressure](../../images/blocks/bodies/cu_set_blood_pressure.svg) | Set Blood Pressure | Set the player's blood pressure. |
-| ![Set Immunity](../../images/blocks/bodies/cu_set_immunity.svg) | Set Immunity | Set the player's immunity. |
-| ![Sleep](../../images/blocks/bodies/cu_sleep.svg) | Sleep | Make the player go to sleep. |
-| ![Wake Up](../../images/blocks/bodies/cu_wake.svg) | Wake Up | Wake the player up from sleep. |
+| ![Eat](../../images/blocks/bodies/cu_eat.png) | Eat | Consume food, increase hunger and weight. |
+| ![Drink](../../images/blocks/bodies/cu_drink.png) | Drink | Drink water to replenish hydration. |
+| ![Set Happiness](../../images/blocks/bodies/cu_set_happiness.png) | Set Happiness | Set the player's happiness level. |
+| ![Set Temperature](../../images/blocks/bodies/cu_set_temperature.png) | Set Temperature | Set the player's body temperature. |
+| ![Talk](../../images/blocks/bodies/cu_talk.png) | Talk | Make the player say specified text. |
+| ![Run Command](../../images/blocks/bodies/cu_run_command.png) | Run Command | Execute a game command. |
+| ![Set Pain](../../images/blocks/bodies/cu_set_pain.png) | Set Pain | Set the player's pain level. |
+| ![Set Stress](../../images/blocks/bodies/cu_set_stress.png) | Set Stress | Set the player's stress level. |
+| ![Set Heart Rate](../../images/blocks/bodies/cu_set_heart_rate.png) | Set Heart Rate | Set the player's heart rate. |
+| ![Set Blood Pressure](../../images/blocks/bodies/cu_set_blood_pressure.png) | Set Blood Pressure | Set the player's blood pressure. |
+| ![Set Immunity](../../images/blocks/bodies/cu_set_immunity.png) | Set Immunity | Set the player's immunity. |
+| ![Sleep](../../images/blocks/bodies/cu_sleep.png) | Sleep | Make the player go to sleep. |
+| ![Wake Up](../../images/blocks/bodies/cu_wake.png) | Wake Up | Wake the player up from sleep. |
 
 ---
 
@@ -38,7 +38,7 @@ Body blocks control player body states like hunger, thirst, mood, temperature, e
 
 ### Eat
 
-![Eat](../../images/blocks/bodies/cu_eat.svg)
+![Eat](../../images/blocks/bodies/cu_eat.png)
 
 Consume food, increase hunger and weight.
 
@@ -48,7 +48,7 @@ Consume food, increase hunger and weight.
 
 ### Drink
 
-![Drink](../../images/blocks/bodies/cu_drink.svg)
+![Drink](../../images/blocks/bodies/cu_drink.png)
 
 Drink water to replenish hydration.
 
@@ -58,7 +58,7 @@ Drink water to replenish hydration.
 
 ### Set Happiness
 
-![Set Happiness](../../images/blocks/bodies/cu_set_happiness.svg)
+![Set Happiness](../../images/blocks/bodies/cu_set_happiness.png)
 
 Set the player's happiness level.
 
@@ -68,7 +68,7 @@ Set the player's happiness level.
 
 ### Set Temperature
 
-![Set Temperature](../../images/blocks/bodies/cu_set_temperature.svg)
+![Set Temperature](../../images/blocks/bodies/cu_set_temperature.png)
 
 Set the player's body temperature.
 
@@ -78,7 +78,7 @@ Set the player's body temperature.
 
 ### Talk
 
-![Talk](../../images/blocks/bodies/cu_talk.svg)
+![Talk](../../images/blocks/bodies/cu_talk.png)
 
 Make the player say specified text.
 
@@ -88,7 +88,7 @@ Make the player say specified text.
 
 ### Run Command
 
-![Run Command](../../images/blocks/bodies/cu_run_command.svg)
+![Run Command](../../images/blocks/bodies/cu_run_command.png)
 
 Execute a game command.
 
@@ -98,7 +98,7 @@ Execute a game command.
 
 ### Set Pain
 
-![Set Pain](../../images/blocks/bodies/cu_set_pain.svg)
+![Set Pain](../../images/blocks/bodies/cu_set_pain.png)
 
 Set the player's pain level.
 
@@ -108,7 +108,7 @@ Set the player's pain level.
 
 ### Set Stress
 
-![Set Stress](../../images/blocks/bodies/cu_set_stress.svg)
+![Set Stress](../../images/blocks/bodies/cu_set_stress.png)
 
 Set the player's stress level.
 
@@ -118,7 +118,7 @@ Set the player's stress level.
 
 ### Set Heart Rate
 
-![Set Heart Rate](../../images/blocks/bodies/cu_set_heart_rate.svg)
+![Set Heart Rate](../../images/blocks/bodies/cu_set_heart_rate.png)
 
 Set the player's heart rate.
 
@@ -128,7 +128,7 @@ Set the player's heart rate.
 
 ### Set Blood Pressure
 
-![Set Blood Pressure](../../images/blocks/bodies/cu_set_blood_pressure.svg)
+![Set Blood Pressure](../../images/blocks/bodies/cu_set_blood_pressure.png)
 
 Set the player's blood pressure.
 
@@ -138,7 +138,7 @@ Set the player's blood pressure.
 
 ### Set Immunity
 
-![Set Immunity](../../images/blocks/bodies/cu_set_immunity.svg)
+![Set Immunity](../../images/blocks/bodies/cu_set_immunity.png)
 
 Set the player's immunity.
 
@@ -148,7 +148,7 @@ Set the player's immunity.
 
 ### Sleep
 
-![Sleep](../../images/blocks/bodies/cu_sleep.svg)
+![Sleep](../../images/blocks/bodies/cu_sleep.png)
 
 Make the player go to sleep.
 
@@ -158,7 +158,7 @@ Make the player go to sleep.
 
 ### Wake Up
 
-![Wake Up](../../images/blocks/bodies/cu_wake.svg)
+![Wake Up](../../images/blocks/bodies/cu_wake.png)
 
 Wake the player up from sleep.
 
