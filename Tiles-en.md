@@ -18,8 +18,8 @@ Tile blocks register and configure custom tiles.
 
 | Block | Name | Description |
 |------|------|------|
-| ![Register Tile](../../images/blocks/tiles/cu_register_tile.png) | Register Tile | Register a new custom tile. |
-| ![Set Tile Property](../../images/blocks/tiles/cu_tile_set_property.png) | Set Tile Property | Set properties of a tile. |
+| ![Register Tile](../../images/blocks/tiles/cu_register_tile.svg) | Register Tile | Register a new custom tile. |
+| ![Set Tile Property](../../images/blocks/tiles/cu_tile_set_property.svg) | Set Tile Property | Set properties of a tile. |
 
 ---
 
@@ -27,7 +27,7 @@ Tile blocks register and configure custom tiles.
 
 ### Register Tile
 
-![Register Tile](../../images/blocks/tiles/cu_register_tile.png)
+![Register Tile](../../images/blocks/tiles/cu_register_tile.svg)
 
 Register a new custom tile.
 
@@ -37,7 +37,7 @@ Register a new custom tile.
 
 ### Set Tile Property
 
-![Set Tile Property](../../images/blocks/tiles/cu_tile_set_property.png)
+![Set Tile Property](../../images/blocks/tiles/cu_tile_set_property.svg)
 
 Set properties of a tile.
 

@@ -18,8 +18,8 @@ Variable blocks create and modify custom variables.
 
 | Block | Name | Description |
 |------|------|------|
-| ![Set Variable](../../images/blocks/variables/cu_var_set.png) | Set Variable | Set a variable to a specified value. |
-| ![Change Variable](../../images/blocks/variables/cu_var_change.png) | Change Variable | Change a variable by a specified amount. |
+| ![Set Variable](../../images/blocks/variables/cu_var_set.svg) | Set Variable | Set a variable to a specified value. |
+| ![Change Variable](../../images/blocks/variables/cu_var_change.svg) | Change Variable | Change a variable by a specified amount. |
 
 ---
 
@@ -27,7 +27,7 @@ Variable blocks create and modify custom variables.
 
 ### Set Variable
 
-![Set Variable](../../images/blocks/variables/cu_var_set.png)
+![Set Variable](../../images/blocks/variables/cu_var_set.svg)
 
 Set a variable to a specified value.
 
@@ -37,7 +37,7 @@ Set a variable to a specified value.
 
 ### Change Variable
 
-![Change Variable](../../images/blocks/variables/cu_var_change.png)
+![Change Variable](../../images/blocks/variables/cu_var_change.svg)
 
 Change a variable by a specified amount.
 

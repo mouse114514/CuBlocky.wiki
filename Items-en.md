@@ -18,13 +18,13 @@ Item action blocks control item usage, consumption, and property settings.
 
 | Block | Name | Description |
 |------|------|------|
-| ![Use/Drop/Equip Item](../../images/blocks/items/cu_item_use.png) | Use/Drop/Equip Item | Use, drop, or equip a specified item. |
-| ![Consume Item](../../images/blocks/items/cu_item_consume.png) | Consume Item | Consume a specified quantity of an item. |
-| ![Set Item Condition](../../images/blocks/items/cu_item_set_condition.png) | Set Item Condition | Set the item's durability. |
-| ![Set Item Weight](../../images/blocks/items/cu_item_set_weight.png) | Set Item Weight | Set the item's weight. |
-| ![Set Item Value](../../images/blocks/items/cu_item_set_value.png) | Set Item Value | Set the item's value. |
-| ![Set Decay Time](../../images/blocks/items/cu_item_set_decay.png) | Set Decay Time | Set the item's decay time. |
-| ![Set Slot Rotation](../../images/blocks/items/cu_item_set_slot_rotation.png) | Set Slot Rotation | Set the item slot's rotation angle. |
+| ![Use/Drop/Equip Item](../../images/blocks/items/cu_item_use.svg) | Use/Drop/Equip Item | Use, drop, or equip a specified item. |
+| ![Consume Item](../../images/blocks/items/cu_item_consume.svg) | Consume Item | Consume a specified quantity of an item. |
+| ![Set Item Condition](../../images/blocks/items/cu_item_set_condition.svg) | Set Item Condition | Set the item's durability. |
+| ![Set Item Weight](../../images/blocks/items/cu_item_set_weight.svg) | Set Item Weight | Set the item's weight. |
+| ![Set Item Value](../../images/blocks/items/cu_item_set_value.svg) | Set Item Value | Set the item's value. |
+| ![Set Decay Time](../../images/blocks/items/cu_item_set_decay.svg) | Set Decay Time | Set the item's decay time. |
+| ![Set Slot Rotation](../../images/blocks/items/cu_item_set_slot_rotation.svg) | Set Slot Rotation | Set the item slot's rotation angle. |
 
 ---
 
@@ -32,7 +32,7 @@ Item action blocks control item usage, consumption, and property settings.
 
 ### Use/Drop/Equip Item
 
-![Use/Drop/Equip Item](../../images/blocks/items/cu_item_use.png)
+![Use/Drop/Equip Item](../../images/blocks/items/cu_item_use.svg)
 
 Use, drop, or equip a specified item.
 
@@ -42,7 +42,7 @@ Use, drop, or equip a specified item.
 
 ### Consume Item
 
-![Consume Item](../../images/blocks/items/cu_item_consume.png)
+![Consume Item](../../images/blocks/items/cu_item_consume.svg)
 
 Consume a specified quantity of an item.
 
@@ -52,7 +52,7 @@ Consume a specified quantity of an item.
 
 ### Set Item Condition
 
-![Set Item Condition](../../images/blocks/items/cu_item_set_condition.png)
+![Set Item Condition](../../images/blocks/items/cu_item_set_condition.svg)
 
 Set the item's durability.
 
@@ -62,7 +62,7 @@ Set the item's durability.
 
 ### Set Item Weight
 
-![Set Item Weight](../../images/blocks/items/cu_item_set_weight.png)
+![Set Item Weight](../../images/blocks/items/cu_item_set_weight.svg)
 
 Set the item's weight.
 
@@ -72,7 +72,7 @@ Set the item's weight.
 
 ### Set Item Value
 
-![Set Item Value](../../images/blocks/items/cu_item_set_value.png)
+![Set Item Value](../../images/blocks/items/cu_item_set_value.svg)
 
 Set the item's value.
 
@@ -82,7 +82,7 @@ Set the item's value.
 
 ### Set Decay Time
 
-![Set Decay Time](../../images/blocks/items/cu_item_set_decay.png)
+![Set Decay Time](../../images/blocks/items/cu_item_set_decay.svg)
 
 Set the item's decay time.
 
@@ -92,7 +92,7 @@ Set the item's decay time.
 
 ### Set Slot Rotation
 
-![Set Slot Rotation](../../images/blocks/items/cu_item_set_slot_rotation.png)
+![Set Slot Rotation](../../images/blocks/items/cu_item_set_slot_rotation.svg)
 
 Set the item slot's rotation angle.
 
