@@ -18,9 +18,9 @@ List blocks create and manipulate list data structures.
 
 | Block | Name | Description |
 |------|------|------|
-| ![Get List Item](../../images/blocks/lists/cu_list_get.svg) | Get List Item | Get an item at a specified index from a list. |
-| ![List Length](../../images/blocks/lists/cu_list_length.svg) | List Length | Get the length of a list. |
-| ![Add to List](../../images/blocks/lists/cu_list_add.svg) | Add to List | Add an item to a list. |
+| ![Get List Item](../../images/blocks/lists/cu_list_get.png) | Get List Item | Get an item at a specified index from a list. |
+| ![List Length](../../images/blocks/lists/cu_list_length.png) | List Length | Get the length of a list. |
+| ![Add to List](../../images/blocks/lists/cu_list_add.png) | Add to List | Add an item to a list. |
 
 ---
 
@@ -28,7 +28,7 @@ List blocks create and manipulate list data structures.
 
 ### Get List Item
 
-![Get List Item](../../images/blocks/lists/cu_list_get.svg)
+![Get List Item](../../images/blocks/lists/cu_list_get.png)
 
 Get an item at a specified index from a list.
 
@@ -38,7 +38,7 @@ Get an item at a specified index from a list.
 
 ### List Length
 
-![List Length](../../images/blocks/lists/cu_list_length.svg)
+![List Length](../../images/blocks/lists/cu_list_length.png)
 
 Get the length of a list.
 
@@ -48,7 +48,7 @@ Get the length of a list.
 
 ### Add to List
 
-![Add to List](../../images/blocks/lists/cu_list_add.svg)
+![Add to List](../../images/blocks/lists/cu_list_add.png)
 
 Add an item to a list.
 

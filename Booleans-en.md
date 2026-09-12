@@ -18,14 +18,14 @@ Boolean blocks are used for logical checks, returning true or false values.
 
 | Block | Name | Description |
 |------|------|------|
-| ![True](../../images/blocks/booleans/cu_true.svg) | True | Returns true. |
-| ![False](../../images/blocks/booleans/cu_false.svg) | False | Returns false. |
-| ![Is Alive](../../images/blocks/booleans/cu_is_alive.svg) | Is Alive | Check if the player is alive. |
-| ![Item Is Equipped](../../images/blocks/booleans/cu_item_is_equipped.svg) | Item Is Equipped | Check if an item is equipped. |
-| ![Item Is In Inventory](../../images/blocks/booleans/cu_item_is_in_inventory.svg) | Item Is In Inventory | Check if an item is in inventory. |
-| ![Number Compare](../../images/blocks/booleans/cu_number_compare.svg) | Number Compare | Compare two numbers. |
-| ![Logic Compare](../../images/blocks/booleans/cu_logic_compare.svg) | Logic Compare | Logical AND/OR operations. |
-| ![Not](../../images/blocks/booleans/cu_not.svg) | Not | Logical NOT operation. |
+| ![True](../../images/blocks/booleans/cu_true.png) | True | Returns true. |
+| ![False](../../images/blocks/booleans/cu_false.png) | False | Returns false. |
+| ![Is Alive](../../images/blocks/booleans/cu_is_alive.png) | Is Alive | Check if the player is alive. |
+| ![Item Is Equipped](../../images/blocks/booleans/cu_item_is_equipped.png) | Item Is Equipped | Check if an item is equipped. |
+| ![Item Is In Inventory](../../images/blocks/booleans/cu_item_is_in_inventory.png) | Item Is In Inventory | Check if an item is in inventory. |
+| ![Number Compare](../../images/blocks/booleans/cu_number_compare.png) | Number Compare | Compare two numbers. |
+| ![Logic Compare](../../images/blocks/booleans/cu_logic_compare.png) | Logic Compare | Logical AND/OR operations. |
+| ![Not](../../images/blocks/booleans/cu_not.png) | Not | Logical NOT operation. |
 
 ---
 
@@ -33,7 +33,7 @@ Boolean blocks are used for logical checks, returning true or false values.
 
 ### True
 
-![True](../../images/blocks/booleans/cu_true.svg)
+![True](../../images/blocks/booleans/cu_true.png)
 
 Returns true.
 
@@ -43,7 +43,7 @@ Returns true.
 
 ### False
 
-![False](../../images/blocks/booleans/cu_false.svg)
+![False](../../images/blocks/booleans/cu_false.png)
 
 Returns false.
 
@@ -53,7 +53,7 @@ Returns false.
 
 ### Is Alive
 
-![Is Alive](../../images/blocks/booleans/cu_is_alive.svg)
+![Is Alive](../../images/blocks/booleans/cu_is_alive.png)
 
 Check if the player is alive.
 
@@ -63,7 +63,7 @@ Check if the player is alive.
 
 ### Item Is Equipped
 
-![Item Is Equipped](../../images/blocks/booleans/cu_item_is_equipped.svg)
+![Item Is Equipped](../../images/blocks/booleans/cu_item_is_equipped.png)
 
 Check if an item is equipped.
 
@@ -73,7 +73,7 @@ Check if an item is equipped.
 
 ### Item Is In Inventory
 
-![Item Is In Inventory](../../images/blocks/booleans/cu_item_is_in_inventory.svg)
+![Item Is In Inventory](../../images/blocks/booleans/cu_item_is_in_inventory.png)
 
 Check if an item is in inventory.
 
@@ -83,7 +83,7 @@ Check if an item is in inventory.
 
 ### Number Compare
 
-![Number Compare](../../images/blocks/booleans/cu_number_compare.svg)
+![Number Compare](../../images/blocks/booleans/cu_number_compare.png)
 
 Compare two numbers.
 
@@ -93,7 +93,7 @@ Compare two numbers.
 
 ### Logic Compare
 
-![Logic Compare](../../images/blocks/booleans/cu_logic_compare.svg)
+![Logic Compare](../../images/blocks/booleans/cu_logic_compare.png)
 
 Logical AND/OR operations.
 
@@ -103,7 +103,7 @@ Logical AND/OR operations.
 
 ### Not
 
-![Not](../../images/blocks/booleans/cu_not.svg)
+![Not](../../images/blocks/booleans/cu_not.png)
 
 Logical NOT operation.
 

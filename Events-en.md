@@ -18,18 +18,18 @@ Event blocks are "hat" blocks that can only be placed at the top of a script as 
 
 | Block | Name | Description |
 |------|------|------|
-| ![When Mod Awakes](../../images/blocks/events/cu_when_awake.svg) | When Mod Awakes | Triggered when the game loads, typically used for initializing variables and settings. |
-| ![Every Frame Update](../../images/blocks/events/cu_when_update.svg) | Every Frame Update | Called once per frame, used for continuous update logic. |
-| ![When Hurt](../../images/blocks/events/cu_when_hurt.svg) | When Hurt | Triggered when the player takes damage. |
-| ![When Die](../../images/blocks/events/cu_when_die.svg) | When Die | Triggered when the player dies. |
-| ![When Pickup Item](../../images/blocks/events/cu_when_pickup.svg) | When Pickup Item | Triggered when the player picks up an item. |
-| ![When Drop Item](../../images/blocks/events/cu_when_drop.svg) | When Drop Item | Triggered when the player drops an item. |
-| ![When Wear Equipment](../../images/blocks/events/cu_when_wear.svg) | When Wear Equipment | Triggered when the player equips equipment. |
-| ![When Healed](../../images/blocks/events/cu_when_heal.svg) | When Healed | Triggered when the player is healed. |
-| ![When Last Stand](../../images/blocks/events/cu_when_laststand.svg) | When Last Stand | Triggered when the player makes a last stand. |
-| ![When Enter World](../../images/blocks/events/cu_when_enter_world.svg) | When Enter World | Triggered when the player enters a new world. |
-| ![Define Item Use](../../images/blocks/events/cu_define_item_use.svg) | Define Item Use | Defines behavior when a custom item is used. |
-| ![Define Item Limb Use](../../images/blocks/events/cu_define_item_limb_use.svg) | Define Item Limb Use | Defines behavior when a custom item is used by a limb. |
+| ![When Mod Awakes](../../images/blocks/events/cu_when_awake.png) | When Mod Awakes | Triggered when the game loads, typically used for initializing variables and settings. |
+| ![Every Frame Update](../../images/blocks/events/cu_when_update.png) | Every Frame Update | Called once per frame, used for continuous update logic. |
+| ![When Hurt](../../images/blocks/events/cu_when_hurt.png) | When Hurt | Triggered when the player takes damage. |
+| ![When Die](../../images/blocks/events/cu_when_die.png) | When Die | Triggered when the player dies. |
+| ![When Pickup Item](../../images/blocks/events/cu_when_pickup.png) | When Pickup Item | Triggered when the player picks up an item. |
+| ![When Drop Item](../../images/blocks/events/cu_when_drop.png) | When Drop Item | Triggered when the player drops an item. |
+| ![When Wear Equipment](../../images/blocks/events/cu_when_wear.png) | When Wear Equipment | Triggered when the player equips equipment. |
+| ![When Healed](../../images/blocks/events/cu_when_heal.png) | When Healed | Triggered when the player is healed. |
+| ![When Last Stand](../../images/blocks/events/cu_when_laststand.png) | When Last Stand | Triggered when the player makes a last stand. |
+| ![When Enter World](../../images/blocks/events/cu_when_enter_world.png) | When Enter World | Triggered when the player enters a new world. |
+| ![Define Item Use](../../images/blocks/events/cu_define_item_use.png) | Define Item Use | Defines behavior when a custom item is used. |
+| ![Define Item Limb Use](../../images/blocks/events/cu_define_item_limb_use.png) | Define Item Limb Use | Defines behavior when a custom item is used by a limb. |
 
 ---
 
@@ -37,7 +37,7 @@ Event blocks are "hat" blocks that can only be placed at the top of a script as 
 
 ### When Mod Awakes
 
-![When Mod Awakes](../../images/blocks/events/cu_when_awake.svg)
+![When Mod Awakes](../../images/blocks/events/cu_when_awake.png)
 
 Triggered when the game loads, typically used for initializing variables and settings.
 
@@ -47,7 +47,7 @@ Triggered when the game loads, typically used for initializing variables and set
 
 ### Every Frame Update
 
-![Every Frame Update](../../images/blocks/events/cu_when_update.svg)
+![Every Frame Update](../../images/blocks/events/cu_when_update.png)
 
 Called once per frame, used for continuous update logic.
 
@@ -57,7 +57,7 @@ Called once per frame, used for continuous update logic.
 
 ### When Hurt
 
-![When Hurt](../../images/blocks/events/cu_when_hurt.svg)
+![When Hurt](../../images/blocks/events/cu_when_hurt.png)
 
 Triggered when the player takes damage.
 
@@ -67,7 +67,7 @@ Triggered when the player takes damage.
 
 ### When Die
 
-![When Die](../../images/blocks/events/cu_when_die.svg)
+![When Die](../../images/blocks/events/cu_when_die.png)
 
 Triggered when the player dies.
 
@@ -77,7 +77,7 @@ Triggered when the player dies.
 
 ### When Pickup Item
 
-![When Pickup Item](../../images/blocks/events/cu_when_pickup.svg)
+![When Pickup Item](../../images/blocks/events/cu_when_pickup.png)
 
 Triggered when the player picks up an item.
 
@@ -87,7 +87,7 @@ Triggered when the player picks up an item.
 
 ### When Drop Item
 
-![When Drop Item](../../images/blocks/events/cu_when_drop.svg)
+![When Drop Item](../../images/blocks/events/cu_when_drop.png)
 
 Triggered when the player drops an item.
 
@@ -97,7 +97,7 @@ Triggered when the player drops an item.
 
 ### When Wear Equipment
 
-![When Wear Equipment](../../images/blocks/events/cu_when_wear.svg)
+![When Wear Equipment](../../images/blocks/events/cu_when_wear.png)
 
 Triggered when the player equips equipment.
 
@@ -107,7 +107,7 @@ Triggered when the player equips equipment.
 
 ### When Healed
 
-![When Healed](../../images/blocks/events/cu_when_heal.svg)
+![When Healed](../../images/blocks/events/cu_when_heal.png)
 
 Triggered when the player is healed.
 
@@ -117,7 +117,7 @@ Triggered when the player is healed.
 
 ### When Last Stand
 
-![When Last Stand](../../images/blocks/events/cu_when_laststand.svg)
+![When Last Stand](../../images/blocks/events/cu_when_laststand.png)
 
 Triggered when the player makes a last stand.
 
@@ -127,7 +127,7 @@ Triggered when the player makes a last stand.
 
 ### When Enter World
 
-![When Enter World](../../images/blocks/events/cu_when_enter_world.svg)
+![When Enter World](../../images/blocks/events/cu_when_enter_world.png)
 
 Triggered when the player enters a new world.
 
@@ -137,7 +137,7 @@ Triggered when the player enters a new world.
 
 ### Define Item Use
 
-![Define Item Use](../../images/blocks/events/cu_define_item_use.svg)
+![Define Item Use](../../images/blocks/events/cu_define_item_use.png)
 
 Defines behavior when a custom item is used.
 
@@ -147,7 +147,7 @@ Defines behavior when a custom item is used.
 
 ### Define Item Limb Use
 
-![Define Item Limb Use](../../images/blocks/events/cu_define_item_limb_use.svg)
+![Define Item Limb Use](../../images/blocks/events/cu_define_item_limb_use.png)
 
 Defines behavior when a custom item is used by a limb.
 
