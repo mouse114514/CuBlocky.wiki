@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="192" height="70" viewBox="-15 -15 192 70">
+  <defs>
+    <filter id="shadow" x="-10%" y="-10%" width="120%" height="120%">
+      <feDropShadow dx="2" dy="2" stdDeviation="2" flood-opacity="0.3"/>
+    </filter>
+  </defs>
+  <g filter="url(#shadow)">
+    
+      <rect x="0" y="0" width="162" height="40" rx="8" fill="#2196f3" stroke="#1769aa" stroke-width="2"/>
+      <text x="10" y="26" font-size="14" font-weight="bold" fill="white">设置物品价值</text>
+      
+        <rect x="92" y="8" width="60" height="24" rx="4" fill="#fff" stroke="#ccc"/>
+        <text x="97" y="24" font-size="12" fill="#333">50</text>
+      <path d="M 0 0 L 8 0 L 8 -6 L 154 -6 L 154 0 L 162 0" 
+            fill="#2196f3" stroke="#1769aa" stroke-width="2"/>
+  </g>
+</svg>

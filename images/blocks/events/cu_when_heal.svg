@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="168" height="70" viewBox="-15 -15 168 70">
+  <defs>
+    <filter id="shadow" x="-10%" y="-10%" width="120%" height="120%">
+      <feDropShadow dx="2" dy="2" stdDeviation="2" flood-opacity="0.3"/>
+    </filter>
+  </defs>
+  <g filter="url(#shadow)">
+    
+      <path d="M 0 15 Q 0 0 15 0 L 123 0 Q 138 0 138 15 L 138 40 L 0 40 Z" 
+            fill="#ff8c1a" stroke="#b26212" stroke-width="2"/>
+      <text x="10" y="26" font-size="14" font-weight="bold" fill="white">当被治疗</text>
+      
+        <rect x="68" y="8" width="60" height="24" rx="4" fill="#fff" stroke="#ccc"/>
+        <text x="73" y="24" font-size="12" fill="#333">5</text>
+  </g>
+</svg>
