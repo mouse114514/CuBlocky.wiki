@@ -8,22 +8,20 @@ CuBlocky provides 80+ blocks organized into 14 categories. Click a category name
 
 ## Block Categories
 
-| Color | Category | Count | Description |
-|-------|----------|-------|-------------|
-| 🟠 | [Events](Events-en) | 12 | Game event hooks (hat blocks): when mod awakes, on update, when hurt, when die, etc. |
-| 🩷 | [Registers](Registers-en) | 5 | Item/recipe/building/tile/locale registration |
-| 🟢 | [Body](Bodies-en) | 13 | Player state: eat, drink, sleep, talk, set pain/stress/heart rate/immunity, etc. |
-| 🔵 | [Items](Items-en) | 7 | Item actions: use, consume, set condition/weight/value/decay/rotation |
-| 🟣 | [Sounds](Sounds-en) | 2 | Play sound effects |
-| 🩵 | [Worlds](Worlds-en) | 4 | Set/destroy tiles, spawn items, give items to player |
-| 🔶 | [Buildings](Buildings-en) | 2 | Register buildings with health, placement, properties |
-| 🟤 | [Tiles](Tiles-en) | 2 | Register tiles with health, collider, generation style |
-| 🔶 | [Flows](Flows-en) | 5 | if/else, repeat, while, for loop |
-| 🟩 | [Values](Values-en) | 21 | Numbers, strings, math operations, random, clamp, string ops |
-| 💜 | [Booleans](Booleans-en) | 8 | true/false, comparisons, logical AND/OR/NOT |
-| 🧡 | [Variables](Variables-en) | 2 | Set/change variables |
-| 💜 | [Lists](Lists-en) | 3 | List operations |
-| 🩵 | [Locales](Locales-en) | 1 | Multi-language support |
+| Icon | Category | Count | Description |
+|------|----------|-------|-------------|
+| [![Event](images/categories/事件.png)](Events-en) | [Events](Events-en) | 12 | Game event hooks (hat blocks): when mod awakes, on update, when hurt, when die, etc. |
+| [![Register](images/categories/注册.png)](Registers-en) | [Registers](Registers-en) | 5 | Item/recipe/building/tile/locale registration |
+| [![Body](images/categories/玩家.png)](Bodies-en) | [Body](Bodies-en) | 13 | Player state: eat, drink, sleep, talk, set pain/stress/heart rate/immunity, etc. |
+| [![Item](images/categories/物品.png)](Items-en) | [Items](Items-en) | 7 | Item actions: use, consume, set condition/weight/value/decay/rotation |
+| [![Sound](images/categories/音效.png)](Sounds-en) | [Sounds](Sounds-en) | 2 | Play sound effects |
+| [![World](images/categories/世界.png)](Worlds-en) | [Worlds](Worlds-en) | 4 | Set/destroy tiles, spawn items, give items to player |
+| [![Building](images/categories/建筑.png)](Buildings-en) | [Buildings](Buildings-en) | 2 | Register buildings with health, placement, properties |
+| [![Tile](images/categories/方块.png)](Tiles-en) | [Tiles](Tiles-en) | 2 | Register tiles with health, collider, generation style |
+| [![Flow](images/categories/流程.png)](Flows-en) | [Flows](Flows-en) | 5 | if/else, repeat, while, for loop |
+| [![Value](images/categories/取值.png)](Values-en) | [Values](Values-en) | 21 | Numbers, strings, math operations, random, clamp, string ops |
+| [![Boolean](images/categories/布尔.png)](Booleans-en) | [Booleans](Booleans-en) | 8 | true/false, comparisons, logical AND/OR/NOT |
+| [![Variable](images/categories/变量.png)](Variables-en) | [Variables](Variables-en) | 2 | Set/change variables |
 
 ---
 
@@ -40,24 +38,3 @@ CuBlocky provides 80+ blocks organized into 14 categories. Click a category name
 | `cu_math_*` | Math blocks | `cu_math_op` |
 | `cu_var_*` | Variable blocks | `cu_var_set` |
 | `cu_list_*` | List blocks | `cu_list_get` |
-
----
-
-## Color Constants
-
-| Color | Purpose | HEX |
-|-------|---------|-----|
-| 🟠 Orange | Events | `#ff8c1a` |
-| 🩷 Pink | Register | `#e91e63` |
-| 🟢 Green | Body | `#4caf50` |
-| 🔵 Blue | Item | `#2196f3` |
-| 🟣 Purple | Sound | `#9c27b0` |
-| 🩵 Cyan | World | `#00bcd4` |
-| 🔶 Deep Orange | Flow | `#ff5722` |
-| 🟩 Lime Green | Value | `#59c059` |
-| 💜 Dark Purple | Boolean | `#7b1fa2` |
-| 🧡 Coral | Variable | `#ff7043` |
-| 💜 Light Purple | List | `#b39ddb` |
-| 🟤 Brown | Tile | `#8d6e63` |
-| 🩵 Teal | Building | `#00897b` |
-| 💙 Indigo | Locale | `#5c6bc0` |

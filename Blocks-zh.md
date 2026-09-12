@@ -8,22 +8,20 @@ CuBlocky 提供 80+ 积木，分为 14 个类别。点击类别名称查看详�
 
 ## 积木分类
 
-| 颜色 | 分类 | 积木数量 | 说明 |
+| 图标 | 分类 | 积木数量 | 说明 |
 |------|------|---------|------|
-| 🟠 | [事件](Events-zh) | 12 | 游戏事件钩子（启动、更新、受伤、死亡等） |
-| 🩷 | [注册](Registers-zh) | 5 | 物品/配方/建筑/地块/本地化注册 |
-| 🟢 | [身体](Bodies-zh) | 13 | 玩家状态：吃、喝、说话、设置属性 |
-| 🔵 | [物品](Items-zh) | 7 | 物品操作：使用、消耗、设置属性 |
-| 🟣 | [![音效](images/categories/音效.png)](Sounds-zh) | 2 | 播放音效 |
-| 🩵 | [世界](Worlds-zh) | 4 | 设置/破坏地块、生成物品 |
-| 🔶 | [建筑](Buildings-zh) | 2 | 注册可放置建筑 |
-| 🟤 | [地块](Tiles-zh) | 2 | 注册自定义地块 |
-| 🔶 | [流程](Flows-zh) | 5 | 如果/否则、循环 |
-| 🟩 | [值](Values-zh) | 21 | 数字、字符串、数学运算 |
-| 💜 | [布尔](Booleans-zh) | 8 | 真/假、比较、逻辑运算 |
-| 🧡 | [变量](Variables-zh) | 2 | 设置/读取变量 |
-| 💜 | 列表 | 3 | 列表操作 |
-| 🩵 | 本地化 | 1 | 多语言支持 |
+| [![事件](images/categories/事件.png)](Events-zh) | [事件](Events-zh) | 12 | 游戏事件钩子（启动、更新、受伤、死亡等） |
+| [![注册](images/categories/注册.png)](Registers-zh) | [注册](Registers-zh) | 5 | 物品/配方/建筑/地块/本地化注册 |
+| [![玩家](images/categories/玩家.png)](Bodies-zh) | [身体](Bodies-zh) | 13 | 玩家状态：吃、喝、说话、设置属性 |
+| [![物品](images/categories/物品.png)](Items-zh) | [物品](Items-zh) | 7 | 物品操作：使用、消耗、设置属性 |
+| [![音效](images/categories/音效.png)](Sounds-zh) | [音效](Sounds-zh) | 2 | 播放音效 |
+| [![世界](images/categories/世界.png)](Worlds-zh) | [世界](Worlds-zh) | 4 | 设置/破坏地块、生成物品 |
+| [![建筑](images/categories/建筑.png)](Buildings-zh) | [建筑](Buildings-zh) | 2 | 注册可放置建筑 |
+| [![方块](images/categories/方块.png)](Tiles-zh) | [地块](Tiles-zh) | 2 | 注册自定义地块 |
+| [![流程](images/categories/流程.png)](Flows-zh) | [流程](Flows-zh) | 5 | 如果/否则、循环 |
+| [![取值](images/categories/取值.png)](Values-zh) | [值](Values-zh) | 21 | 数字、字符串、数学运算 |
+| [![布尔](images/categories/布尔.png)](Booleans-zh) | [布尔](Booleans-zh) | 8 | 真/假、比较、逻辑运算 |
+| [![变量](images/categories/变量.png)](Variables-zh) | [变量](Variables-zh) | 2 | 设置/读取变量 |
 
 ---
 
@@ -40,24 +38,3 @@ CuBlocky 提供 80+ 积木，分为 14 个类别。点击类别名称查看详�
 | `cu_math_*` | 数学积木 | `cu_math_op` |
 | `cu_var_*` | 变量积木 | `cu_var_set` |
 | `cu_list_*` | 列表积木 | `cu_list_get` |
-
----
-
-## 颜色常量
-
-| 颜色 | 用途 | HEX |
-|------|------|-----|
-| 🟠 橙色 | 事件 | `#ff8c1a` |
-| 🩷 粉色 | 注册 | `#e91e63` |
-| 🟢 绿色 | 身体 | `#4caf50` |
-| 🔵 蓝色 | 物品 | `#2196f3` |
-| 🟣 紫色 | 音效 | `#9c27b0` |
-| 🩵 青色 | 世界 | `#00bcd4` |
-| 🔶 深橙色 | 流程 | `#ff5722` |
-| 🟩 浅绿色 | 数值 | `#59c059` |
-| 💜 深紫色 | 布尔 | `#7b1fa2` |
-| 🧡 珊瑚色 | 变量 | `#ff7043` |
-| 💜 淡紫色 | 列表 | `#b39ddb` |
-| 🟤 棕色 | 地块 | `#8d6e63` |
-| 🩵 蓝绿色 | 建筑 | `#00897b` |
-| 💙 靛蓝色 | 本地化 | `#5c6bc0` |
