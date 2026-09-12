@@ -22,20 +22,20 @@ Scratch 风格的积木编辑器，用于创建 [Casualties Unknown](https://sto
 
 | 颜色 | 分类 | 说明 |
 |------|------|------|
-| 🟠 | [事件](Events-zh) | 游戏事件钩子（启动、更新、受伤、死亡等） |
-| 🩷 | [注册](Registers-zh) | 物品/配方/建筑/地块/本地化注册 |
-| 🟢 | [身体](Bodies-zh) | 玩家状态：吃、喝、说话、设置属性 |
-| 🔵 | [物品](Items-zh) | 物品操作：使用、消耗、设置属性 |
-| 🟣 | [音效](Sounds-zh) | 播放音效 |
-| 🩵 | [世界](Worlds-zh) | 设置/破坏地块、生成物品 |
-| 🔶 | [建筑](Buildings-zh) | 注册可放置建筑 |
-| 🟤 | [地块](Tiles-zh) | 注册自定义地块 |
+| 🟠 | [![事件](images/categories/事件.png)](Events-zh) | 游戏事件钩子（启动、更新、受伤、死亡等） |
+| 🩷 | [![注册](images/categories/注册.png)](Registers-zh) | 物品/配方/建筑/地块/本地化注册 |
+| 🟢 | [![玩家](images/categories/玩家.png)](Bodies-zh) | 玩家状态：吃、喝、说话、设置属性 |
+| 🔵 | [![物品](images/categories/物品.png)](Items-zh) | 物品操作：使用、消耗、设置属性 |
+| 🟣 | [![音效](images/categories/音效.png)](Sounds-zh) | 播放音效 |
+| 🩵 | [![世界](images/categories/世界.png)](Worlds-zh) | 设置/破坏地块、生成物品 |
+| 🔶 | [![建筑](images/categories/建筑.png)](Buildings-zh) | 注册可放置建筑 |
+| 🟤 | [![方块](images/categories/方块.png)](Tiles-zh) | 注册自定义地块 |
 | 🟣 | [流程](Flows-zh) | 如果/否则、循环 |
-| 🟩 | [值](Values-zh) | 数字、字符串、数学运算 |
-| 💜 | [布尔](Booleans-zh) | 真/假、比较、逻辑运算 |
-| 🧡 | [变量](Variables-zh) | 设置/读取变量 |
-| 💜 | [列表](Lists-zh) | 列表操作 |
-| 🩵 | [本地化](Locales-zh) | 多语言支持 |
+| 🟩 | [![取值](images/categories/取值.png)](Values-zh) | 数字、字符串、数学运算 |
+| 💜 | [![布尔](images/categories/布尔.png)](Booleans-zh) | 真/假、比较、逻辑运算 |
+| 🧡 | [![变量](images/categories/变量.png)](Variables-zh) | 设置/读取变量 |
+| 💜 | 列表 | 列表操作 |
+| 🩵 | 本地化 | 多语言支持 |
 
 ---
 
