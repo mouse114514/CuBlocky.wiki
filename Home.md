@@ -1,5 +1,5 @@
-# Welcome
+# CuBlocky Wiki
 
-> **[中文版](Home-zh)** | **[English](Home-en)**
+> [中文版](Home-zh) | [English](Home-en)
 
-Choose your language to get started.
+Scratch-style block editor for creating [Casualties Unknown](https://store.steampowered.com/app/3113590/Casualties_Unknown/) mods.

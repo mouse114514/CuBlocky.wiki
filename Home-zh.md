@@ -22,19 +22,20 @@ Scratch 风格的积木编辑器，用于创建 [Casualties Unknown](https://sto
 
 | 颜色 | 分类 | 说明 |
 |------|------|------|
-| 🟠 | [事件](Blocks-Events-zh) | 游戏事件钩子（启动、更新、受伤、死亡等） |
-| 🩷 | [注册](Blocks-Register-zh) | 物品/配方/建筑/地块/液体/本地化注册 |
-| 🟢 | [身体](Blocks-Body-zh) | 玩家状态：吃、喝、说话、设置属性 |
-| 🩵 | [肢体](Blocks-Limb-zh) | 单肢健康、疼痛、出血、骨折/截肢 |
-| 🔵 | [物品](Blocks-Item-zh) | 物品操作：使用、消耗、设置属性 |
-| 🟣 | [音效](Blocks-Sound-zh) | 播放音效 |
-| 🩵 | [世界](Blocks-World-zh) | 设置/破坏地块、生成物品 |
-| 🔶 | [建筑](Blocks-Building-zh) | 注册可放置建筑 |
-| 🟤 | [地块](Blocks-Tile-zh) | 注册自定义地块 |
-| 🟣 | [流程](Blocks-Flow-zh) | 如果/否则、循环 |
-| 🟩 | [值](Blocks-Value-zh) | 数字、字符串、数学运算 |
-| 💜 | [布尔](Blocks-Boolean-zh) | 真/假、比较、逻辑运算 |
-| 🧡 | [变量](Blocks-Variable-zh) | 设置/读取变量 |
+| 🟠 | [事件](Events-zh) | 游戏事件钩子（启动、更新、受伤、死亡等） |
+| 🩷 | [注册](Registers-zh) | 物品/配方/建筑/地块/本地化注册 |
+| 🟢 | [身体](Bodies-zh) | 玩家状态：吃、喝、说话、设置属性 |
+| 🔵 | [物品](Items-zh) | 物品操作：使用、消耗、设置属性 |
+| 🟣 | [音效](Sounds-zh) | 播放音效 |
+| 🩵 | [世界](Worlds-zh) | 设置/破坏地块、生成物品 |
+| 🔶 | [建筑](Buildings-zh) | 注册可放置建筑 |
+| 🟤 | [地块](Tiles-zh) | 注册自定义地块 |
+| 🟣 | [流程](Flows-zh) | 如果/否则、循环 |
+| 🟩 | [值](Values-zh) | 数字、字符串、数学运算 |
+| 💜 | [布尔](Booleans-zh) | 真/假、比较、逻辑运算 |
+| 🧡 | [变量](Variables-zh) | 设置/读取变量 |
+| 💜 | [列表](Lists-zh) | 列表操作 |
+| 🩵 | [本地化](Locales-zh) | 多语言支持 |
 
 ---
 

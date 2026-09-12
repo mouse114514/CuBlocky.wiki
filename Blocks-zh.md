@@ -2,7 +2,7 @@
 
 > **[English](Blocks-en)** | [返回首页](Home-zh)
 
-所有积木按分类整理，点击分类名称查看详细说明。
+CuBlocky 提供 80+ 积木，分为 14 个类别。点击类别名称查看详细文档。
 
 ---
 
@@ -10,44 +10,54 @@
 
 | 颜色 | 分类 | 积木数量 | 说明 |
 |------|------|---------|------|
-| 🟠 | [事件](Blocks-Events-zh) | 10 | 游戏事件钩子（帽子积木） |
-| 🩷 | [注册](Blocks-Register-zh) | 14 | 物品/配方/建筑/地块/液体/本地化 |
-| 🟢 | [身体](Blocks-Body-zh) | 20+ | 玩家状态设置 |
-| 🩵 | [肢体](Blocks-Limb-zh) | 15+ | 单肢状态访问与操作 |
-| 🔵 | [物品](Blocks-Item-zh) | 12 | 物品操作 |
-| 🟣 | [音效](Blocks-Sound-zh) | 2 | 播放音效 |
-| 🩵 | [世界](Blocks-World-zh) | 7 | 世界操作 |
-| 🔶 | [建筑](Blocks-Building-zh) | 4 | 注册建筑 |
-| 🟤 | [地块](Blocks-Tile-zh) | 4 | 注册地块 |
-| 🔶 | [本地化](Blocks-Locale-zh) | 1 | 注册翻译 |
-| 🔶 | [流程](Blocks-Flow-zh) | 5 | 控制流 |
-| 🟩 | [值](Blocks-Value-zh) | 15+ | 数学/字符串/随机 |
-| 💜 | [布尔](Blocks-Boolean-zh) | 10+ | 比较/逻辑 |
-| 🧡 | [变量](Blocks-Variable-zh) | 2 | 变量操作 |
-| 🟣 | [列表](Blocks-List-zh) | 3 | 列表操作 |
+| 🟠 | [事件](Events-zh) | 12 | 游戏事件钩子（启动、更新、受伤、死亡等） |
+| 🩷 | [注册](Registers-zh) | 5 | 物品/配方/建筑/地块/本地化注册 |
+| 🟢 | [身体](Bodies-zh) | 13 | 玩家状态：吃、喝、说话、设置属性 |
+| 🔵 | [物品](Items-zh) | 7 | 物品操作：使用、消耗、设置属性 |
+| 🟣 | [音效](Sounds-zh) | 2 | 播放音效 |
+| 🩵 | [世界](Worlds-zh) | 4 | 设置/破坏地块、生成物品 |
+| 🔶 | [建筑](Buildings-zh) | 2 | 注册可放置建筑 |
+| 🟤 | [地块](Tiles-zh) | 2 | 注册自定义地块 |
+| 🔶 | [流程](Flows-zh) | 5 | 如果/否则、循环 |
+| 🟩 | [值](Values-zh) | 21 | 数字、字符串、数学运算 |
+| 💜 | [布尔](Booleans-zh) | 8 | 真/假、比较、逻辑运算 |
+| 🧡 | [变量](Variables-zh) | 2 | 设置/读取变量 |
+| 💜 | [列表](Lists-zh) | 3 | 列表操作 |
+| 🩵 | [本地化](Locales-zh) | 1 | 多语言支持 |
 
 ---
 
-## 快速查找
+## 积木命名规则
 
-### 按功能查找
-
-| 想要... | 查看分类 |
-|---------|----------|
-| 响应游戏事件 | [事件](Blocks-Events-zh) |
-| 注册新物品 | [注册](Blocks-Register-zh) |
-| 操作玩家状态 | [身体](Blocks-Body-zh) |
-| 操作肢体 | [肢体](Blocks-Limb-zh) |
-| 操作物品属性 | [物品](Blocks-Item-zh) |
-| 操作世界 | [世界](Blocks-World-zh) |
-| 条件判断 | [流程](Blocks-Flow-zh)、[布尔](Blocks-Boolean-zh) |
-| 数学计算 | [值](Blocks-Value-zh) |
-| 存储数据 | [变量](Blocks-Variable-zh) |
+| 前缀 | 类型 | 示例 |
+|------|------|------|
+| `cu_when_*` | 事件积木 | `cu_when_awake` |
+| `cu_register_*` | 注册积木 | `cu_register_item` |
+| `cu_set_*` | 设置积木 | `cu_set_happiness` |
+| `cu_item_*` | 物品积木 | `cu_item_use` |
+| `cu_play_*` | 音效积木 | `cu_play_sound` |
+| `cu_world_*` | 世界积木 | `cu_world_set_block` |
+| `cu_math_*` | 数学积木 | `cu_math_op` |
+| `cu_var_*` | 变量积木 | `cu_var_set` |
+| `cu_list_*` | 列表积木 | `cu_list_get` |
 
 ---
 
-## 下一步
+## 颜色常量
 
-选择一个分类开始学习：
-- 新手推荐从 [事件](Blocks-Events-zh) 和 [身体](Blocks-Body-zh) 开始
-- 进阶学习 [注册](Blocks-Register-zh) 和 [物品](Blocks-Item-zh)
+| 颜色 | 用途 | HEX |
+|------|------|-----|
+| 🟠 橙色 | 事件 | `#ff8c1a` |
+| 🩷 粉色 | 注册 | `#e91e63` |
+| 🟢 绿色 | 身体 | `#4caf50` |
+| 🔵 蓝色 | 物品 | `#2196f3` |
+| 🟣 紫色 | 音效 | `#9c27b0` |
+| 🩵 青色 | 世界 | `#00bcd4` |
+| 🔶 深橙色 | 流程 | `#ff5722` |
+| 🟩 浅绿色 | 数值 | `#59c059` |
+| 💜 深紫色 | 布尔 | `#7b1fa2` |
+| 🧡 珊瑚色 | 变量 | `#ff7043` |
+| 💜 淡紫色 | 列表 | `#b39ddb` |
+| 🟤 棕色 | 地块 | `#8d6e63` |
+| 🩵 蓝绿色 | 建筑 | `#00897b` |
+| 💙 靛蓝色 | 本地化 | `#5c6bc0` |
