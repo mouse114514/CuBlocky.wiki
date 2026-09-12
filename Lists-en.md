@@ -18,9 +18,9 @@ List blocks create and manipulate list data structures.
 
 | Block | Name | Description |
 |------|------|------|
-| ![Get List Item](images/blocks/lists/cu_list_get.png) | Get List Item | Get an item at a specified index from a list. |
-| ![List Length](images/blocks/lists/cu_list_length.png) | List Length | Get the length of a list. |
-| ![Add to List](images/blocks/lists/cu_list_add.png) | Add to List | Add an item to a list. |
+| ![Get List Item](images/blocks/lists/cu_list_get.png) | [Get List Item](cu_list_get-en) | Get an item at a specified index from a list. |
+| ![List Length](images/blocks/lists/cu_list_length.png) | [List Length](cu_list_length-en) | Get the length of a list. |
+| ![Add to List](images/blocks/lists/cu_list_add.png) | [Add to List](cu_list_add-en) | Add an item to a list. |
 
 ---
 

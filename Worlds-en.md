@@ -18,10 +18,10 @@ World action blocks modify the game world, like placing/breaking blocks, spawnin
 
 | Block | Name | Description |
 |------|------|------|
-| ![Set Block](images/blocks/worlds/cu_world_set_block.png) | Set Block | Place a block at specified coordinates. |
-| ![Destroy Block](images/blocks/worlds/cu_world_destroy_block.png) | Destroy Block | Destroy a block at specified coordinates. |
-| ![Spawn Item](images/blocks/worlds/cu_world_spawn_item.png) | Spawn Item | Spawn an item at specified coordinates. |
-| ![Give Item to Player](images/blocks/worlds/cu_world_give_item.png) | Give Item to Player | Give a specified quantity of an item to the player. |
+| ![Set Block](images/blocks/worlds/cu_world_set_block.png) | [Set Block](cu_world_set_tile-en) | Place a block at specified coordinates. |
+| ![Destroy Block](images/blocks/worlds/cu_world_destroy_block.png) | [Destroy Block](cu_world_destroy_block-en) | Destroy a block at specified coordinates. |
+| ![Spawn Item](images/blocks/worlds/cu_world_spawn_item.png) | [Spawn Item](cu_world_spawn_item-en) | Spawn an item at specified coordinates. |
+| ![Give Item to Player](images/blocks/worlds/cu_world_give_item.png) | [Give Item to Player](cu_give_item-en) | Give a specified quantity of an item to the player. |
 
 ---
 
@@ -33,7 +33,7 @@ World action blocks modify the game world, like placing/breaking blocks, spawnin
 
 Place a block at specified coordinates.
 
-**Block ID:** `cu_world_set_block`
+**Block ID:** `cu_world_set_tile`
 
 ---
 
@@ -63,7 +63,7 @@ Spawn an item at specified coordinates.
 
 Give a specified quantity of an item to the player.
 
-**Block ID:** `cu_world_give_item`
+**Block ID:** `cu_give_item`
 
 ---
 

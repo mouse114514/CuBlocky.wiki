@@ -18,8 +18,8 @@
 
 | 积木 | 名称 | 说明 |
 |------|------|------|
-| ![注册建筑](images/blocks/buildings/cu_register_building.png) | 注册建筑 | 注册一个新的自定义建筑。 |
-| ![设置建筑属性](images/blocks/buildings/cu_building_set_property.png) | 设置建筑属性 | 设置建筑的属性。 |
+| ![注册建筑](images/blocks/buildings/cu_register_building.png) | [注册建筑](cu_register_building-zh) | 注册一个新的自定义建筑。 |
+| ![设置建筑属性](images/blocks/buildings/cu_building_set_property.png) | [设置建筑属性](cu_building_set_property-zh) | 设置建筑的属性。 |
 
 ---
 

@@ -18,8 +18,8 @@ Building blocks register and configure custom buildings.
 
 | Block | Name | Description |
 |------|------|------|
-| ![Register Building](images/blocks/buildings/cu_register_building.png) | Register Building | Register a new custom building. |
-| ![Set Building Property](images/blocks/buildings/cu_building_set_property.png) | Set Building Property | Set properties of a building. |
+| ![Register Building](images/blocks/buildings/cu_register_building.png) | [Register Building](cu_register_building-en) | Register a new custom building. |
+| ![Set Building Property](images/blocks/buildings/cu_building_set_property.png) | [Set Building Property](cu_building_set_property-en) | Set properties of a building. |
 
 ---
 

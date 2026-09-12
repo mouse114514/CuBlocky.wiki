@@ -18,11 +18,11 @@ Flow control blocks manage program execution flow like conditionals and loops.
 
 | Block | Name | Description |
 |------|------|------|
-| ![If...Then](images/blocks/flows/cu_if.png) | If...Then | Conditional check, executes internal code when condition is met. |
-| ![If...Then...Else](images/blocks/flows/cu_if_else.png) | If...Then...Else | Conditional check with else branch. |
-| ![Repeat...Times](images/blocks/flows/cu_repeat.png) | Repeat...Times | Execute code a specified number of times. |
-| ![While Loop](images/blocks/flows/cu_while.png) | While Loop | Continuously loop while condition is met. |
-| ![For Loop](images/blocks/flows/cu_for_loop.png) | For Loop | Loop from start value to end value. |
+| ![If...Then](images/blocks/flows/cu_if.png) | [If...Then](cu_if-en) | Conditional check, executes internal code when condition is met. |
+| ![If...Then...Else](images/blocks/flows/cu_if_else.png) | [If...Then...Else](cu_if_else-en) | Conditional check with else branch. |
+| ![Repeat...Times](images/blocks/flows/cu_repeat.png) | [Repeat...Times](cu_repeat-en) | Execute code a specified number of times. |
+| ![While Loop](images/blocks/flows/cu_while.png) | [While Loop](cu_while-en) | Continuously loop while condition is met. |
+| ![For Loop](images/blocks/flows/cu_for_loop.png) | [For Loop](cu_for_loop-en) | Loop from start value to end value. |
 
 ---
 

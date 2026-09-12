@@ -18,10 +18,10 @@
 
 | 积木 | 名称 | 说明 |
 |------|------|------|
-| ![设置方块](images/blocks/worlds/cu_world_set_block.png) | 设置方块 | 在指定坐标放置方块。 |
-| ![破坏方块](images/blocks/worlds/cu_world_destroy_block.png) | 破坏方块 | 破坏指定坐标的方块。 |
-| ![生成物品](images/blocks/worlds/cu_world_spawn_item.png) | 生成物品 | 在指定坐标生成物品。 |
-| ![给予玩家物品](images/blocks/worlds/cu_world_give_item.png) | 给予玩家物品 | 给玩家指定数量的物品。 |
+| ![设置方块](images/blocks/worlds/cu_world_set_block.png) | [设置方块](cu_world_set_tile-zh) | 在指定坐标放置方块。 |
+| ![破坏方块](images/blocks/worlds/cu_world_destroy_block.png) | [破坏方块](cu_world_destroy_block-zh) | 破坏指定坐标的方块。 |
+| ![生成物品](images/blocks/worlds/cu_world_spawn_item.png) | [生成物品](cu_world_spawn_item-zh) | 在指定坐标生成物品。 |
+| ![给予玩家物品](images/blocks/worlds/cu_world_give_item.png) | [给予玩家物品](cu_give_item-zh) | 给玩家指定数量的物品。 |
 
 ---
 
@@ -33,7 +33,7 @@
 
 在指定坐标放置方块。
 
-**Block ID:** `cu_world_set_block`
+**Block ID:** `cu_world_set_tile`
 
 ---
 
@@ -63,7 +63,7 @@
 
 给玩家指定数量的物品。
 
-**Block ID:** `cu_world_give_item`
+**Block ID:** `cu_give_item`
 
 ---
 

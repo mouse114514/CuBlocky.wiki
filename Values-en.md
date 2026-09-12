@@ -18,27 +18,27 @@ Value reporter blocks get and calculate various values, can be embedded in other
 
 | Block | Name | Description |
 |------|------|------|
-| ![Number](images/blocks/values/cu_number.png) | Number | Direct number constant input. |
-| ![Text](images/blocks/values/cu_text.png) | Text | Direct text constant input. |
-| ![Get Variable](images/blocks/values/cu_var_get.png) | Get Variable | Get the value of a variable. |
-| ![Custom Item](images/blocks/values/cu_item_custom.png) | Custom Item | Reference a custom item. |
-| ![Happiness](images/blocks/values/cu_happiness.png) | Happiness | Get the player's current happiness. |
-| ![Temperature](images/blocks/values/cu_temperature.png) | Temperature | Get the player's current temperature. |
-| ![Hunger](images/blocks/values/cu_hunger.png) | Hunger | Get the player's current hunger. |
-| ![Weight](images/blocks/values/cu_weight.png) | Weight | Get the player's current weight. |
-| ![Position X](images/blocks/values/cu_position_x.png) | Position X | Get the player's current X position. |
-| ![Position Y](images/blocks/values/cu_position_y.png) | Position Y | Get the player's current Y position. |
-| ![Item Condition](images/blocks/values/cu_item_condition.png) | Item Condition | Get the current item's durability. |
-| ![Item Name](images/blocks/values/cu_item_name.png) | Item Name | Get the current item's name. |
-| ![World Time](images/blocks/values/cu_world_time.png) | World Time | Get the current world time. |
-| ![Block At](images/blocks/values/cu_world_block_at.png) | Block At | Get the block type at specified coordinates. |
-| ![Clamp](images/blocks/values/cu_math_clamp.png) | Clamp | Clamp a value between minimum and maximum. |
-| ![Math Operation](images/blocks/values/cu_math_op.png) | Math Operation | Perform math operations (add, subtract, multiply, etc.). |
-| ![Math Function](images/blocks/values/cu_math_func.png) | Math Function | Use math functions (round, absolute, etc.). |
-| ![Random Integer](images/blocks/values/cu_math_random.png) | Random Integer | Generate a random integer in specified range. |
-| ![String Operation](images/blocks/values/cu_string_op.png) | String Operation | Perform string operations (length, concatenation, etc.). |
-| ![String Contains](images/blocks/values/cu_string_contains.png) | String Contains | Check if a string contains a substring. |
-| ![Player Depth](images/blocks/values/cu_world_depth.png) | Player Depth | Get the player's current depth in meters. |
+| ![Number](images/blocks/values/cu_number.png) | [Number](cu_number-en) | Direct number constant input. |
+| ![Text](images/blocks/values/cu_text.png) | [Text](cu_text-en) | Direct text constant input. |
+| ![Get Variable](images/blocks/values/cu_var_get.png) | [Get Variable](cu_var_get-en) | Get the value of a variable. |
+| ![Custom Item](images/blocks/values/cu_item_custom.png) | [Custom Item](cu_item_custom-en) | Reference a custom item. |
+| ![Happiness](images/blocks/values/cu_happiness.png) | [Happiness](cu_happiness-en) | Get the player's current happiness. |
+| ![Temperature](images/blocks/values/cu_temperature.png) | [Temperature](cu_temperature-en) | Get the player's current temperature. |
+| ![Hunger](images/blocks/values/cu_hunger.png) | [Hunger](cu_hunger-en) | Get the player's current hunger. |
+| ![Weight](images/blocks/values/cu_weight.png) | [Weight](cu_weight-en) | Get the player's current weight. |
+| ![Position X](images/blocks/values/cu_position_x.png) | [Position X](cu_position_x-en) | Get the player's current X position. |
+| ![Position Y](images/blocks/values/cu_position_y.png) | [Position Y](cu_position_y-en) | Get the player's current Y position. |
+| ![Item Condition](images/blocks/values/cu_item_condition.png) | [Item Condition](cu_item_condition-en) | Get the current item's durability. |
+| ![Item Name](images/blocks/values/cu_item_name.png) | [Item Name](cu_item_name-en) | Get the current item's name. |
+| ![World Time](images/blocks/values/cu_world_time.png) | [World Time](cu_world_time-en) | Get the current world time. |
+| ![Block At](images/blocks/values/cu_world_block_at.png) | [Block At](cu_world_block_at-en) | Get the block type at specified coordinates. |
+| ![Clamp](images/blocks/values/cu_math_clamp.png) | [Clamp](cu_math_clamp-en) | Clamp a value between minimum and maximum. |
+| ![Math Operation](images/blocks/values/cu_math_op.png) | [Math Operation](cu_math_op-en) | Perform math operations (add, subtract, multiply, etc.). |
+| ![Math Function](images/blocks/values/cu_math_func.png) | [Math Function](cu_math_func-en) | Use math functions (round, absolute, etc.). |
+| ![Random Integer](images/blocks/values/cu_math_random.png) | [Random Integer](cu_math_random-en) | Generate a random integer in specified range. |
+| ![String Operation](images/blocks/values/cu_string_op.png) | [String Operation](cu_string_op-en) | Perform string operations (length, concatenation, etc.). |
+| ![String Contains](images/blocks/values/cu_string_contains.png) | [String Contains](cu_string_contains-en) | Check if a string contains a substring. |
+| ![Player Depth](images/blocks/values/cu_world_depth.png) | [Player Depth](cu_world_depth-en) | Get the player's current depth in meters. |
 
 ---
 

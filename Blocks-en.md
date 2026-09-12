@@ -34,7 +34,7 @@ CuBlocky provides 80+ blocks organized into 14 categories. Click a category name
 | `cu_set_*` | Setter blocks | `cu_set_happiness` |
 | `cu_item_*` | Item blocks | `cu_item_use` |
 | `cu_play_*` | Sound blocks | `cu_play_sound` |
-| `cu_world_*` | World blocks | `cu_world_set_block` |
+| `cu_world_*` | World blocks | `cu_world_set_tile` |
 | `cu_math_*` | Math blocks | `cu_math_op` |
 | `cu_var_*` | Variable blocks | `cu_var_set` |
 | `cu_list_*` | List blocks | `cu_list_get` |

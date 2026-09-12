@@ -18,14 +18,14 @@
 
 | 积木 | 名称 | 说明 |
 |------|------|------|
-| ![真](images/blocks/booleans/cu_true.png) | 真 | 返回真值。 |
-| ![假](images/blocks/booleans/cu_false.png) | 假 | 返回假值。 |
-| ![是否存活](images/blocks/booleans/cu_is_alive.png) | 是否存活 | 检查玩家是否存活。 |
-| ![物品是否装备中](images/blocks/booleans/cu_item_is_equipped.png) | 物品是否装备中 | 检查物品是否已装备。 |
-| ![物品是否在背包中](images/blocks/booleans/cu_item_is_in_inventory.png) | 物品是否在背包中 | 检查物品是否在背包中。 |
-| ![数字比较](images/blocks/booleans/cu_number_compare.png) | 数字比较 | 比较两个数字的大小关系。 |
-| ![逻辑比较](images/blocks/booleans/cu_logic_compare.png) | 逻辑比较 | 逻辑且/或运算。 |
-| ![非](images/blocks/booleans/cu_not.png) | 非 | 逻辑非运算。 |
+| ![真](images/blocks/booleans/cu_true.png) | [真](cu_true-zh) | 返回真值。 |
+| ![假](images/blocks/booleans/cu_false.png) | [假](cu_false-zh) | 返回假值。 |
+| ![是否存活](images/blocks/booleans/cu_is_alive.png) | [是否存活](cu_is_alive-zh) | 检查玩家是否存活。 |
+| ![物品是否装备中](images/blocks/booleans/cu_item_is_equipped.png) | [物品是否装备中](cu_item_is_equipped-zh) | 检查物品是否已装备。 |
+| ![物品是否在背包中](images/blocks/booleans/cu_item_is_in_inventory.png) | [物品是否在背包中](cu_item_is_in_inventory-zh) | 检查物品是否在背包中。 |
+| ![数字比较](images/blocks/booleans/cu_number_compare.png) | [数字比较](cu_number_compare-zh) | 比较两个数字的大小关系。 |
+| ![逻辑比较](images/blocks/booleans/cu_logic_compare.png) | [逻辑比较](cu_logic_compare-zh) | 逻辑且/或运算。 |
+| ![非](images/blocks/booleans/cu_not.png) | [非](cu_not-zh) | 逻辑非运算。 |
 
 ---
 

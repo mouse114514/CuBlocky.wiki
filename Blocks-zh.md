@@ -34,7 +34,7 @@ CuBlocky 提供 80+ 积木，分为 14 个类别。点击类别名称查看详�
 | `cu_set_*` | 设置积木 | `cu_set_happiness` |
 | `cu_item_*` | 物品积木 | `cu_item_use` |
 | `cu_play_*` | 音效积木 | `cu_play_sound` |
-| `cu_world_*` | 世界积木 | `cu_world_set_block` |
+| `cu_world_*` | 世界积木 | `cu_world_set_tile` |
 | `cu_math_*` | 数学积木 | `cu_math_op` |
 | `cu_var_*` | 变量积木 | `cu_var_set` |
 | `cu_list_*` | 列表积木 | `cu_list_get` |

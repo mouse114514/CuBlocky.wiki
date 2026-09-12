@@ -18,7 +18,7 @@ Locale blocks add multi-language support for mod content.
 
 | Block | Name | Description |
 |------|------|------|
-| ![Register Locale](images/blocks/locales/cu_register_locale.png) | Register Locale | Register multilingual names for items, buildings, etc. |
+| ![Register Locale](images/blocks/locales/cu_register_locale.png) | [Register Locale](cu_register_locale-en) | Register multilingual names for items, buildings, etc. |
 
 ---
 
